@@ -1,0 +1,48 @@
+# Showcase metadata (RFC 0015 §3).
+title: Die Debatte um das bedingungslose Grundeinkommen — Systematic CAA
+summary: >-
+  Systematic annotation, map and reconstruction (in German) of the pro and
+  contra positions on the unconditional basic income by Michael Opielka and
+  Christoph Butterwegge, from the bpb Netzdebatte dossier "Zukunft der Arbeit"
+  (2015–2016), with the dossier's background texts as context.
+topics: [unconditional basic income, welfare state, social policy, future of work]
+language: de
+authors: [{ name: Gregor Betz, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts), as an SPDX identifier. Not the corpus: quoted spans stay under
+# their authors' copyright.
+license: CC-BY-4.0
+corpus:
+  position_opielka.md:
+    citation: 'Opielka, Michael. "Was für ein Grundeinkommen spricht". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 21.12.2015.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/217822/was-fuer-ein-grundeinkommen-spricht/
+  position_butterwegge.md:
+    citation: 'Butterwegge, Christoph. "Das bedingungslose Grundeinkommen zerstört den Wohlfahrtsstaat". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 21.12.2015.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/217778/das-bedingungslose-grundeinkommen-zerstoert-den-wohlfahrtsstaat/
+  background_arbeit-per-click.md:
+    citation: 'Netzdebatte Redaktion. "Arbeit per Click: das Potenzial der Crowd nutzen". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 19.01.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/219010/arbeit-per-click-das-potenzial-der-crowd-nutzen/
+  background_editorial.md:
+    citation: 'Netzdebatte Redaktion. "Editorial: Zukunft der Arbeit". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 21.12.2015.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/217775/editorial-zukunft-der-arbeit/
+  background_fischer-drei-modelle.md:
+    citation: 'Fischer, Ute. "Das Bedingungslose Grundeinkommen - Drei Modelle". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 17.03.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/223286/das-bedingungslose-grundeinkommen-drei-modelle/
+  background_glossar.md:
+    citation: '"Glossar: Zukunft der Arbeit". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 21.12.2015.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/217787/glossar-zukunft-der-arbeit/
+  background_morozov-silicon-valley.md:
+    citation: 'Morozov, Evgeny. "Das Silicon Valley fordert ein Grundeinkommen - gut so!". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 07.04.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/224411/das-silicon-valley-fordert-ein-grundeinkommen-gut-so/
+  background_muench-umbrueche.md:
+    citation: 'Münch, Merlin. "Umbrüche: Arbeit war gestern, oder?". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 02.02.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/219915/umbrueche-arbeit-war-gestern-oder/
+  background_nie-wieder-normal.md:
+    citation: '"Nie wieder "normal" arbeiten!". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 20.01.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/219101/nie-wieder-normal-arbeiten/
+  background_post-arbeitsgesellschaft.md:
+    citation: '"Leben in der Post-Arbeitsgesellschaft". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 25.01.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/219396/leben-in-der-post-arbeitsgesellschaft/
+  background_presseschau.md:
+    citation: 'Netzdebatte Redaktion. "Presseschau: Das Bedingungslose Grundeinkommen". Bundeszentrale für politische Bildung, Netzdebatte "Zukunft der Arbeit", 04.02.2016.'
+    url: https://www.bpb.de/themen/medien-journalismus/netzdebatte/220119/presseschau-das-bedingungslose-grundeinkommen/
