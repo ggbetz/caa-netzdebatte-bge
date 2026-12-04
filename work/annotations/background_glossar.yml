@@ -1,0 +1,8 @@
+---
+source: corpus/background_glossar.md
+---
+- kind: section
+  id: S-glossar-begriffe
+  title: Glossar
+  summary: "Titel, Quellennotiz, Lead und 13 Kurzdefinitionen zur Arbeitswelt im Umbruch (Arbeiten 4.0, Automatisierung, Clickworker, Coworking, Crowdsourcing, demografischer Wandel, Digitalnomade, Digitalisierung der Arbeitswelt, Flexibilisierung, Gig-Economy, Share-Economy, Work-Life-Balance, Zeitarbeit). Das Bedingungslose Grundeinkommen wird als finanzpolitisches Konzept definiert, nach dem allen Bürger/-innen ohne direkte Gegenleistung und ohne Unterscheidung eine festgelegte, existenzsichernde staatliche Transferleistung gezahlt wird."
+  regex: '^# Glossar: Zukunft der Arbeit'

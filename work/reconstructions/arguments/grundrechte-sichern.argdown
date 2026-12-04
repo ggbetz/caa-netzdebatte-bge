@@ -1,0 +1,18 @@
+/*
+  Logische Rekonstruktion: <Grundrechte sichern> (Opielka, konstruiertes Bruecken-Argument).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  RFC 0002 Kante 1: ersetzt die direkte Entailment-Kante
+  [BGE als soziales Buergerrecht] +> [Opielka-These], die nicht groundbar war
+  (Is-Ought-Luecke; deskriptiver Buergerrecht-Claim, normative These).
+  Praktischer Syllogismus; keine Formalisierung. Konstruiertes Argument —
+  kein annotation_ids-Block (kein Span im Text; Brueckenpraemissen-Anker Z.21).
+*/
+
+<Grundrechte sichern> {implicit_premises: [4]}
+
+(1) [BGE als soziales Buergerrecht]: Ein Grundeinkommen ist ein Grundrecht: das Recht auf ein existenzsicherndes Einkommen, das jedes Mitglied der Gesellschaft unabhaengig von Leistung und Herkunft beanspruchen kann.  // corpus/position_opielka.md:17 („Etwa die Hälfte des gesellschaftlichen Einkommens wird ... allen Bürgern als Grundrecht garantiert")
+(2) Wir brauchen soziale Grundrechte fuer alle Menschen, die dauerhaft in Deutschland leben; das Grundrecht auf ein Einkommen gehoert dazu.  // corpus/position_opielka.md:21 („wir brauchen soziale Grundrechte ... Das Grundrecht auf ein Einkommen gehört dazu")
+(3) Ein allgemeines, gleiches Grundeinkommen macht den gesellschaftlichen Reichtum allen Mitgliedern zugaenglich: Es gewaehrt ihnen unmittelbare Teilhabe am gesellschaftlichen Reichtum.  // corpus/position_opielka.md:17 („Eine Grundeinkommensgesellschaft ist eine reiche Gesellschaft, die ihren Reichtum allen Mitgliedern zugänglich macht"), :7 („allgemeine, gleiche und unmittelbare Nutznießung aller Menschen an den Erträgen")
+(4) Was die Gesellschaft braucht, sollte sie ihren Mitgliedern sichern, und zwar durch ein allgemeines, gleiches Grundeinkommen.  // implizit; normative Bruecke des praktischen Syllogismus, durch Opielka Z.21 lizenziert (differenziert zu (2): (2) nennt den Bedarf an sozialen Grundrechten, (4) die Bruecke vom Bedarf zur Sicherungsweise)
+-- {"from": [1,2,3,4], "scheme": "Praktischer Syllogismus (deskriptiv-normative Bruecke)"} --
+(5) [Opielka-These]: Die Gesellschaft sollte allen Mitgliedern ueber ein allgemeines, gleiches Grundeinkommen unmittelbare Teilhabe am gesellschaftlichen Reichtum sichern.

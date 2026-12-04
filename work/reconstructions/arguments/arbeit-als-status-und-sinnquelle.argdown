@@ -1,0 +1,18 @@
+/*
+  Logische Rekonstruktion: <Arbeit als Status- und Sinnquelle> (Butterwegge, Z.21).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Rekonstruiert nur das soziologische Ausgrenzungs-Argument (RFC 0001 D4); das
+  oekonomische Entkopplungs-Argument desselben Absatzes ist als
+  <Sicherung basiert auf Erwerbsarbeit> eigenstaendig rekonstruiert.
+  Ohne Formalisierung.
+*/
+
+<Arbeit als Status- und Sinnquelle> {implicit_premises: [2,4]}
+
+(1) In einer Arbeitsgesellschaft haengen Lebenszufriedenheit, sozialer Status und Selbstwertgefuehl an der Berufstaetigkeit: soziale Anerkennung wird an der Berufstaetigkeit als Massstab gemessen.  // corpus/position_butterwegge.md:21
+(2) Auch wer durch ein Grundeinkommen materiell abgesichert ist, waere als Erwerbsloser ohne Berufstaetigkeit; materielle Absicherung verschafft keine Berufstaetigkeit.  // implizit
+-- {"from": [1,2], "scheme": "Instanziierung: der Anerkennungs-Massstab gilt auch fuer materiell abgesicherte Erwerbslose"} --
+(3) Auch wer durch ein Grundeinkommen materiell abgesichert ist, faende als Erwerbsloser in einer Arbeitsgesellschaft an der Berufstaetigkeit als Massstab sozialer Anerkennung keine soziale Anerkennung.  // aus (1), (2)
+(4) Wer in einer Arbeitsgesellschaft an der Berufstaetigkeit als Massstab sozialer Anerkennung gemessen wird, ohne berufstaetig zu sein, dem bleibt soziale Anerkennung versagt: seine soziale Ausgrenzung bliebe bestehen.  // implizit
+-- {"from": [3,4], "scheme": "sozialwissenschaftliches Konsequenz-Argument (Ausgrenzung trotz materieller Absicherung)"} --
+(5) [Soziale Ausgrenzung bleibt]: Selbst wenn Erwerbslose durch ein Grundeinkommen materiell besser abgesichert waeren, bliebe das Problem ihrer sozialen Ausgrenzung bestehen.

@@ -1,0 +1,14 @@
+/*
+  Logische Rekonstruktion: <Selektionsproblematik ist unspezifisch> (Opielka, A.4).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Lesart nach RFC 0001 D3 (Widerlegung/Entkraeftung, nicht Konzession), ohne Formalisierung.
+*/
+
+<Selektionsproblematik ist unspezifisch> {implicit_premises: [3]}
+
+(1) Ein Grundeinkommen wuerde vermutlich dazu beitragen, dass wohlhabende Gesellschaften noch genauer pruefen, welche Zuwanderer die besten Integrationschancen haben.  // Konzession; corpus/position_opielka.md:21
+(2) Eine solche verschaerfte Pruefung gilt fuer jede gute Sozialpolitik — bei Gesundheit, Bildung, Wohnen wie Pflege.  // corpus/position_opielka.md:21
+(3) Was fuer jede gute Sozialpolitik gilt, begruendet keinen spezifischen Einwand gegen das BGE.  // implizit
+-- {"from": [1,2,3], "scheme": "Widerlegung durch Unspezifitaet (Parallelfall; RFC 0001 D3: Widerlegung, nicht Konzession)"} --
+(4) [Die Selektionsproblematik ist ein unspezifischer Einwand]: Die Selektionsproblematik ist ein unspezifischer Einwand: Sie entkraeftet das BGE nicht.
+  -> [Die Selektionsproblematik ist ein spezifischer Einwand gegen das BGE]

@@ -1,0 +1,18 @@
+---
+source: corpus/background_editorial.md
+---
+- kind: section
+  id: S-editorial-einleitung
+  title: "Einleitung: Netzdebatte Zukunft der Arbeit"
+  summary: "Titel, Quellennotiz, Lead und Einführung: Das Internet verändert die Arbeitswelt — mehr Flexibilität und Mobilität, neue Arbeits- und Lebensmodelle (Digitalnomaden, Plattformarbeit, Share-Economy, Crowdwork). Der neue Schwerpunkt stellt drei exemplarische Lebensentwürfe vor (Bruns, Spät, Hargarten), die für die Umbrüche in der Arbeitswelt stehen."
+  regex: '^# Editorial: Zukunft der Arbeit'
+- kind: section
+  id: S-editorial-schattenseiten
+  title: Nicht alles Gold, was glänzt
+  summary: "Schattenseiten der neuen Flexibilität: Zeit- und Leiharbeit, Honorarverträge und befristete Stellen werden zur Normalität, Festanstellung zur Ausnahme; die Online-Vermittlung von Dienstleistungen befördert globale Konkurrenz zu fraglichen Konditionen (Stundenlöhne unter dem Mindestlohn, Arbeitszeiten über der 40-Stunden-Woche). Arbeitsmodelle, die nicht in die bisherigen Sozial- und Absicherungssysteme passen; dazu drei Expertenstimmen (Pelzer, Schulz-Montag, Leimeister)."
+  regex: '^## Nicht alles Gold, was glänzt'
+- kind: section
+  id: S-editorial-umbrueche
+  title: Umbrüche
+  summary: "Gesellschaftliche Herausforderungen: Der demografische Wandel führt dazu, dass immer weniger junge Arbeitnehmer/-innen immer mehr alte Menschen versorgen müssen; der Fachkräftemangel nimmt zu, und die Integration der zugewanderten Arbeitskräfte ist eine der großen Aufgaben der Zeit. Drei Expertenstimmen (Renn, Brandl, Giesecke) und Ausblick: Beim Blick auf die Zukunft der Arbeit geht es um die aktive Gestaltung von Gesellschaft, Solidarität und Integration sowie um die persönliche Frage nach dem guten Leben."
+  regex: '^## Umbrüche'

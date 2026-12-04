@@ -1,0 +1,28 @@
+/*
+  Logische Rekonstruktion: <Umsetzbarkeit> (Opielka, Z.21).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Grobe Rekonstruktion (Nebenargument), ohne Formalisierung.
+  RFC R1-minor: Der fruehere Claim [BGE technisch umsetzbar] uebergriff den Text:
+  O:21 sagt nur, die technischen Fragen seien "nicht einfach, aber loesbar", und
+  das Argument selbst schliesst "Praktische Unloesbarkeit spricht nicht gegen das
+  BGE". Rekonstruktion nun in zwei Schritten: (1) loesbar -> (3) Unloesbarkeit
+  spricht nicht dagegen. Der frueheren Kante zu
+  [Allgemein-bedingungsloses BGE nicht verwirklichbar] entspricht keine
+  deklarierbare Relation mehr: Dass die technischen Fragen loesbar sind,
+  widerspricht weder der Aussage, das allgemein-bedingungslose BGE sei (aus
+  Finanzierungs- und Politikgruenden, B:17) so nicht zu verwirklichen, noch
+  folgt daraus etwas darueber. Karte: beide alten Kanten
+  ([BGE technisch umsetzbar] -> bzw. >< [Allgemein-bedingungsloses BGE nicht
+  verwirklichbar]) streichen; Claim [BGE technisch umsetzbar] ersetzen durch
+  [Die technischen Umsetzungsfragen des BGE sind loesbar] mit Proposition
+  "Die technischen Umsetzungsfragen des BGE — Verhaeltnis zum Arbeitsmarkt
+  (Kombilohn) und zu anderen Sozialleistungen (Rente u.a.) — sind nicht einfach,
+  aber loesbar."
+*/
+
+<Umsetzbarkeit> {implicit_premises: [2]}
+
+(1) [Die technischen Umsetzungsfragen des BGE sind loesbar]: Die technischen Umsetzungsfragen des BGE — das Verhaeltnis zum Arbeitsmarkt (Kombilohn) und zu anderen Sozialleistungen (Rente u.a.) — sind nicht einfach, aber loesbar.  // corpus/position_opielka.md:21
+(2) Wenn die technischen Umsetzungsfragen eines Reformvorhabens loesbar sind, spricht praktische Unloesbarkeit nicht gegen das Vorhaben.  // implizit
+-- {"from": [1,2], "scheme": "Entkraeftung des Umsetzbarkeits-Einwands (RFC 0001 D5)"} --
+(3) [Praktische Unloesbarkeit spricht nicht gegen das BGE]: Praktische Unloesbarkeit spricht nicht gegen das BGE.

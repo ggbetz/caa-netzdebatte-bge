@@ -1,0 +1,24 @@
+/*
+  Logische Rekonstruktion: <Butterwegges Gesamturteil> (Butterwegge, konstruiertes Aggregations-Argument).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  RFC 0002 Kante 3: ersetzt die direkte Entailment-Kante
+  [BGE zerstoert die Wohlfahrtsstaatsarchitektur] +> [Butterwegge-These]
+  (ein einzelner Konjunkt impliziert nicht die viergliedrige Konjunktion).
+  Aggregiert den Architektur-Claim (gleiche Aussage als Praemisse) mit den
+  Schluss-Claims der Einwand-Rekonstruktionen zur These-Konjunktion
+  (RFC 0001 D6; Begründungsverbund).
+  [Soziale Ausgrenzung bleibt] gehoert NICHT zur Aggregation: Weder der
+  These-Wortlaut („zerstoert ..., ist ungerecht, nicht finanzierbar und
+  entkoppelt zu Unrecht ...") noch Butterwegge Z.5 fuehren Ausgrenzung als
+  Konjunkt; der Gist in map.argdown zaehlt ebenfalls nur drei Praemissen-Claims.
+  Konstruiertes Argument — kein annotation_ids-Block.
+*/
+
+<Butterwegges Gesamturteil>
+
+(1) [BGE zerstoert die Wohlfahrtsstaatsarchitektur]: Das BGE wuerde die auf Sozialversicherungen gegruendete Architektur des Wohlfahrtsstaats zerstoeren.  // gleiche Aussage wie der Claim-Knoten; Schluss von <Konstruktionsbruch> und <Sicherung basiert auf Erwerbsarbeit>
+(2) [BGE waere ungerecht]: Das BGE waere ungerecht: Es behandelt mit einer einheitlichen Zahlung ungleiche Einkommens- und Vermoegensverhaeltnisse gleich und verfehlt damit die Gerechtigkeit.  // Schluss von <Gießkannengerechtigkeits-Einwand>
+(3) [BGE nicht zugleich finanzierbar und gerecht]: Das BGE ist in keiner Variante zugleich finanzierbar und gerecht.  // Schluss von <Finanzierungsdilemma>
+(4) Das BGE entkoppelt die soziale Sicherung zu Unrecht von der Erwerbsarbeit: Die soziale Sicherung basiert auf Erwerbsarbeit und laesst sich nicht von ihr entkoppeln.  // corpus/position_butterwegge.md:21 („Man kann die soziale Sicherung nicht von der Erwerbsarbeit entkoppeln, basiert Erstere doch auf Letzterer."); die Bewertung „zu Unrecht" gibt den These-Wortlaut der RFC 0001 D6 wieder (Butterwegges eigene Charakterisierung, Z.5) und ist hier als Zuschreibung gelesen, nicht als selbstaendige normative Praemisse
+-- {"from": [1,2,3,4], "scheme": "Konjunktions-Einfuehrung (Aggregations-Argument)"} --
+(5) [Butterwegge-These]: Das BGE zerstoert die Architektur des Wohlfahrtsstaats, ist ungerecht, nicht finanzierbar und entkoppelt zu Unrecht soziale Sicherung von Erwerbsarbeit.

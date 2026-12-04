@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "ses_dbeb11c91ffea878kH9RdD9LuK",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.3.0",
+    "commit": "a56d271",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-12-04T13:46:58Z",
+  "ended": "2026-12-04T13:56:39Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Comprehensive corpus argumentation analysis",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:46:58Z",
+      "ended": "2026-12-04T13:56:39Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 48,
+          "tokens": {
+            "input": 183680,
+            "output": 9545,
+            "reasoning": 2285,
+            "cache_read": 1138176,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 49,
+      "tool_failures": 7,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dbeb09e25ffeteGHdGBOFiNW8V",
+      "parent": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "role": "research-assistant",
+      "title": "Survey corpus themes",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:47:31Z",
+      "ended": "2026-12-04T13:48:26Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 16,
+          "tokens": {
+            "input": 93849,
+            "output": 6366,
+            "reasoning": 1038,
+            "cache_read": 362816,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 24,
+      "tool_failures": 3,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dbeafc027ffejTTtEq4bO743od",
+      "parent": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "role": "annotator",
+      "title": "Draft coarse synopsis (German)",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:48:27Z",
+      "ended": "2026-12-04T13:49:49Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 17,
+          "tokens": {
+            "input": 84587,
+            "output": 5808,
+            "reasoning": 6265,
+            "cache_read": 288256,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dbeae740fffebPcT13KoQc9pW0",
+      "parent": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "role": "annotator",
+      "title": "Partition corpus into sections",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:49:53Z",
+      "ended": "2026-12-04T13:52:40Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 47,
+          "tokens": {
+            "input": 259776,
+            "output": 18653,
+            "reasoning": 6093,
+            "cache_read": 1958656,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 76,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dbeabd47dffeXrPG7QyLwXZgn5",
+      "parent": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "role": "governance-steward",
+      "title": "Stage-two spec check",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:52:44Z",
+      "ended": "2026-12-04T13:53:03Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 4,
+          "tokens": {
+            "input": 32608,
+            "output": 1097,
+            "reasoning": 1029,
+            "cache_read": 12800,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 6,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dbeab6188ffet2ZCBsO1GgARM7",
+      "parent": "ses_dbeb11c91ffea878kH9RdD9LuK",
+      "role": "mapper",
+      "title": "Build pilot-slice argument map",
+      "outcome": "succeeded",
+      "started": "2026-12-04T13:53:14Z",
+      "ended": "2026-12-04T13:55:41Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 32,
+          "tokens": {
+            "input": 174099,
+            "output": 37974,
+            "reasoning": 2059,
+            "cache_read": 1469568,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 38,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    }
+  ]
+}

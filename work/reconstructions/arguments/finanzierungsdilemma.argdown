@@ -1,0 +1,79 @@
+/*
+  Logische Rekonstruktion: <Finanzierungsdilemma> (Butterwegge, Z.15-17).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Feingliedrige Rekonstruktion (Schluesselargument), formalisiert (SMT-LIB).
+  Serielle Anbindung: Premisse (5) ist die Konklusion (6) von
+  <Beduerftigkeitspruefung bleibt> als gleichlautende Praemisse
+  (zweites Horn, Z.17);
+  die Detailkette zur Pruefung der Einkommens- und Vermoegensverhaeltnisse
+  ist dort ausgegliedert, dieses Argument traegt nur die Dilemma-Struktur
+  (zwei Varianten -> Gesamturteil). Die Attacke auf [BGE als soziales
+  Buergerrecht] ist in der Rekonstruktion nicht als Widerspruch begruendbar.
+
+  Formalisierung (Revision durch die Formalisierung, Relevanz-Check):
+  Die fruehere Gerechtigkeits-Teilkette zum ersten Horn ((i) ungerecht, weil
+  auch Millionaere den Einheitsbetrag erhielten) ist fuer die Konklusion
+  "in keiner Variante ZUGLEICH finanzierbar und gerecht" redundant: Fuer
+  jede Variante genuegt eine falsche Eigenschaft, und fuer Variante (i) ist
+  die Nicht-Finanzierbarkeit (Z.15) eine davon. Die Gerechtigkeitskritik der
+  allgemeinen Variante (gleiche Zahlung auf ungleiche Verhaeltnisse) ist
+  in der Map bereits durch <Gießkannengerechtigkeits-Einwand> ->
+  [BGE waere ungerecht] vertreten und wurde daher hier ausgegliedert.
+  Namentlich Butterwegges Fairness-Beschwerde zu Variante (i) (Z.15: auch
+  Millionaere erhielten den Einheitsbetrag neben Schwerstbehinderten) ist
+  dort als <Gießkannengerechtigkeits-Einwand> repraesentiert.
+  (1) wird als Erschoepftheitsaussage formalisiert ("nur auf zwei Arten");
+  die Konklusion konditional (wuerde-Lesart des claims: waere eine Variante
+  verwirklicht, waere sie nicht beides).
+*/
+
+<Finanzierungsdilemma> {implicit_premises: [3,6]}
+
+(1) Das BGE ist nur auf zwei Arten verwirklichbar: (i) in voller Allgemeinheit — jeder Buerger erhaelt es unabhaengig von seinen Einkommens- und Vermoegensverhaeltnissen — oder (ii) mit Beduerftigkeitsabstufung — wohlhabende Buerger erhalten es nicht bzw. es wird ihnen bei der Steuererhebung wieder abgezogen.  // corpus/position_butterwegge.md:15,17
+{
+  formula: "(forall ((v Variante)) (or (= v vi) (= v va)))"
+  declarations:
+    "(declare-sort Variante)": "Arten der Verwirklichung des BGE (erschöpfend die zwei diskutierten)"
+    "(declare-const vi Variante)": "Variante (i): Verwirklichung in voller Allgemeinheit"
+    "(declare-const va Variante)": "Variante (ii): Verwirklichung mit Bedürftigkeitsabstufung"
+    "(declare-fun Verwirklicht (Variante) Bool)": "das BGE wird auf die Art v verwirklicht"
+}
+(2) In Variante (i) muessten Finanzmassen bewegt werden, die das Volumen des heutigen Bundeshaushalts (ca. 300 Mrd. Euro) um ein Mehrfaches uebersteigen.  // corpus/position_butterwegge.md:15
+{
+  formula: "(=> (Verwirklicht vi) (FinanzmassenWeitUeberHaushalt vi))"
+  declarations:
+    "(declare-fun FinanzmassenWeitUeberHaushalt (Variante) Bool)": "die Variante erfordert Finanzmassen weit über dem Volumen des Bundeshaushalts"
+}
+(3) Eine BGE-Variante, die Finanzmassen weit ueber dem Bundeshaushalt erfordert, ist nicht finanzierbar.  // implizit
+{
+  formula: "(forall ((v Variante)) (=> (FinanzmassenWeitUeberHaushalt v) (not (Finanzierbar v))))"
+  declarations:
+    "(declare-fun Finanzierbar (Variante) Bool)": "die Variante ist finanzierbar"
+}
+-- {"from": [2,3]} --
+(4) Waere Variante (i) verwirklicht, waere sie nicht finanzierbar.
+{
+  formula: "(=> (Verwirklicht vi) (not (Finanzierbar vi)))"
+}
+(5) [Allgemein-bedingungsloses BGE nicht verwirklichbar]: Die Beduerftigkeitspruefung bleibt: Ein real verwirklichtes BGE waere weder allgemein noch bedingungslos — das allgemeine, bedingungslose Grundeinkommen der Befuerworter ist so nicht zu verwirklichen.  // corpus/position_butterwegge.md:17; = Schluss (6) von <Beduerftigkeitspruefung bleibt>
+{
+  formula: "(=> (Verwirklicht va) (WederAllgemeinNochBedingungslos va))"
+  declarations:
+    "(declare-fun WederAllgemeinNochBedingungslos (Variante) Bool)": "in der Variante ist das BGE weder allgemein noch bedingungslos"
+}
+(6) Ein BGE, das weder allgemein noch bedingungslos ist, verfehlt das Versprechen eines gerechten Grundeinkommens.  // implizit
+{
+  formula: "(forall ((v Variante)) (=> (WederAllgemeinNochBedingungslos v) (not (Gerecht v))))"
+  declarations:
+    "(declare-fun Gerecht (Variante) Bool)": "die Variante ist (als gerechtes, wirkliches BGE) gerecht"
+}
+-- {"from": [5,6]} --
+(7) Waere Variante (ii) verwirklicht, waere sie nicht als gerechtes, wirkliches BGE vertretbar.
+{
+  formula: "(=> (Verwirklicht va) (not (Gerecht va)))"
+}
+-- {"from": [1,4,7], "scheme": "Dilemma-Argument"} --
+(8) [BGE nicht zugleich finanzierbar und gerecht]: Das BGE ist in keiner Variante zugleich finanzierbar und gerecht.
+{
+  formula: "(forall ((v Variante)) (=> (Verwirklicht v) (not (and (Finanzierbar v) (Gerecht v)))))"
+}

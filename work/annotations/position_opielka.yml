@@ -1,0 +1,108 @@
+---
+source: corpus/position_opielka.md
+---
+- kind: section
+  id: S-opielka-leitfrage-rahmen
+  title: "Leitfrage und Rahmen: Sozialpolitik als Arena der Gesellschaftsgestaltung"
+  summary: "Titel, Quellennotiz und Lead, gefolgt von der Einführung: Sozialpolitik als zentrale Arena der Gesellschaftsgestaltung im Wohlfahrtskapitalismus (Esping-Andersen) unter der Bedingung der Globalisierung, die die nationalstaatliche Konstitution des Sozialstaats gefährdet und zugleich eine menschenrechtliche Begründung fordert. Aufstellung der Leitfrage: Wäre eine allgemeine, gleiche und unmittelbare Teilhabe aller an den Erträgen der Wirtschaft durch sozialpolitische Regulierung ratsam, und nähme ein garantiertes Grundeinkommen darin eine zentrale Rolle ein?"
+  regex: '^# Was für ein Grundeinkommen spricht'
+- kind: section
+  id: S-opielka-zukunft-sozialstaat
+  title: Die Zukunft des Sozialstaats
+  summary: "Alternativensetzung für die künftige Sozialpolitik: entweder Strukturinnovationen wie das garantierte Grundeinkommen, die die erwerbsbezogene Logik des Sozialstaats verändern, oder Fortschreibung der Workfare-Agenda (Reagan, Thatcher, Blair, Schröder) mit verschärfter Kopplung von Erwerbsarbeit und Sozialeinkommen („Kommodifizierung“). Kritik am Diskurs der „arbeitenden Mitte“ (Sigmar Gabriel), in dem „Arbeit“ stets Erwerbs- und Lohnarbeit meint."
+  regex: '^## Die Zukunft des Sozialstaats'
+  children:
+    # Karte: <Alternativen-Argument>; der Text stellt die Alternative als
+    # rhetorische Frage, die Karte liest sie systematisch als Argument.
+    - kind: argument
+      id: A-alternativen-argument
+      regex: 'Sind Strukturinnovationen wie das garantierte Grundeinkommen geradezu erforderlich.*?fortgeschrieben werden\?'
+      supports: [C-opielka-these]
+      labels: [Alternativen-Argument]
+- kind: section
+  id: S-opielka-andere-gesellschaft
+  title: Eine andere Gesellschaft
+  summary: "Kernthese: Das Grundeinkommen als Recht auf ein existenzsicherndes Einkommen, das jedes Gesellschaftsmitglied unabhängig von Leistung und Herkunft beanspruchen kann — ein Grundrecht, an dem sich die Institutionen an den Menschenrechten ausrichten. Etwa die Hälfte des gesellschaftlichen Einkommens wird vor aller Verteilung über Arbeit oder Vermögen allen garantiert; die Grundeinkommensgesellschaft ist eine reiche Gesellschaft, die ihren Reichtum allen Mitgliedern zugänglich macht („Gesellschaft für Alle“)."
+  regex: '^## Eine andere Gesellschaft'
+  children:
+    # RFC 0002 Kante 1: Die direkte Unterstuetzung auf C-opielka-these wurde
+    # gestrichen (Is-Ought-Luecke, nicht groundbar); die Unterstuetzung laeuft
+    # nun ueber das konstruierte Bruecken-Argument <Grundrechte sichern>
+    # ([BGE als soziales Buergerrecht] <+ <Grundrechte sichern> <+
+    # [Opielka-These]). Grenzueberschreitende Argument-Kanten sind im
+    # Annotationsschema nicht ausdrückbar.
+    - kind: claim
+      id: C-bge-soziales-buergerrecht
+      regex: 'Ein Grundeinkommen ist das Recht auf ein existenzsicherndes Einkommen, das jedes Mitglied einer Gesellschaft unabhängig von Leistung und Herkunft beanspruchen kann\.'
+      labels: [BGE als soziales Buergerrecht]
+    - kind: argument
+      id: A-rechtebasierte-begruendung
+      regex: 'Eine Gesellschaft mit Grundeinkommen ist eine andere Gesellschaft.*?als Grundrecht garantiert\.'
+      supports: [C-bge-soziales-buergerrecht]
+      labels: [Rechtebasierte Begruendung]
+    - kind: claim
+      id: C-opielka-these
+      regex: 'Eine Grundeinkommensgesellschaft ist eine reiche Gesellschaft, die ihren Reichtum allen Mitgliedern zugänglich macht\.'
+      labels: [Opielka-These]
+- kind: section
+  id: S-opielka-modell-fuer-alle
+  title: Ein Modell für alle
+  summary: "Einwandbehandlung und Fazit: Vereinbart sich ein Grundeinkommen als soziales Bürgerrecht mit großer Migration und Flüchtlingsintegration, ohne das Ausländer-Vorurteil zu bestätigen? Entkräftung: Die Selektionsproblematik gilt für jede gute Sozialpolitik; das Grundeinkommen soll Schritt um Schritt weltweit erkämpft werden. Beleg: höchste Gerichte und Bevölkerungsmehrheit stünden hinter sozialen Grundrechten für alle Dauerhaftlebenden; die technische Umsetzung (Kombilohn, Verhältnis zu Rente) sei nicht einfach, aber lösbar. Fazit: kein Milch und Honig, aber Sicherheit."
+  regex: '^## Ein Modell für alle'
+  children:
+    # <Migrations-Einwand> (Opielka Z.21, Einwandbehandlung): Span der
+    # textlichen Praemisse (1) samt der einleitenden Einwands-Frage; die
+    # Konklusion [Ein allgemeines Grundeinkommen ist als soziales
+    # Buerrecht problematisch] ist eine rekonstruierte Paraphrase — der
+    # Span ist die naechstliegende wortwoertliche Passage (rhetorische
+    # Frage). Die implizite Praemisse (2) [Die Selektionsproblematik ist
+    # ein spezifischer Einwand gegen das BGE] bleibt ohne Span (implizit,
+    # kein Textanker — kein Span erfunden). Rekonstruktion:
+    # migrations-einwand.argdown.
+    - kind: argument
+      id: A-migrations-einwand
+      regex: 'Würde nicht durch ein Grundeinkommen auch für Flüchtlinge das Vorurteil bestätigt.*?Integrationschancen haben\.'
+      supports: [C-bge-als-buerrecht-problematisch]
+      labels: [Migrations-Einwand]
+      # Karte (R1-minor): Die Kante A-migrations-einwand attacks
+      # C-bge-soziales-buergerrecht wurde als nicht groundbar gestrichen
+      # (Is-Ought-Luecke). Das Argument zielt nun auf den eigenstaendigen
+      # Claim [Ein allgemeines Grundeinkommen ist als soziales
+      # Buergerrecht problematisch], der vom Einwand unterstuetzt wird.
+      children:
+        - kind: claim
+          id: C-bge-als-buerrecht-problematisch
+          regex: 'Würde nicht durch ein Grundeinkommen auch für Flüchtlinge das Vorurteil bestätigt.*?einwandern wollen\?'
+          labels: [Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch]
+    # <Selektionsproblematik ist unspezifisch>: entkraeftet den Einwand,
+    # weil die Selektionsproblematik fuer jede gute Sozialpolitik gilt.
+    # Karte: reduzierter Angriff <Selektionsproblematik ist unspezifisch>
+    # -> <Migrations-Einwand> (Ziel ist die implizite Praemisse (2) in
+    # migrations-einwand.argdown, die keinen Span hat — daher Angriff auf
+    # Argument-Ebene, gespiegelt als A-selektionsproblematik attacks
+    # A-migrations-einwand).
+    - kind: argument
+      id: A-selektionsproblematik
+      regex: 'Aber das gilt für jede gute Sozialpolitik.*?weltweit erkämpft\.'
+      attacks: [A-migrations-einwand]
+      labels: [Selektionsproblematik ist unspezifisch]
+    # Karte: <Umsetzbarkeit> greift <Beduerftigkeitspruefung bleibt> im
+    # Butterwegge-Text an; relationen ueber Dateigrenzen sind im Schema
+    # nicht ausdrückbar — die Kante bleibt der Karte überlassen. Der
+    # Schluss-Claim [BGE technisch umsetzbar] ist eine rekonstruierte
+    # Paraphrase („Praktische Unloesbarkeit spricht nicht gegen das BGE");
+    # der Span ist die naechstliegende wortwoertliche Passage.
+    - kind: argument
+      id: A-umsetzbarkeit
+      regex: 'Die technische Umsetzung.*?nicht einfach, aber lösbar\.'
+      labels: [Umsetzbarkeit]
+      # Karte (R1-minor): Die Unterstuetzung A-umsetzbarkeit supports
+      # C-bge-technisch-umsetzbar wurde gestrichen; die Karte traegt nun
+      # die Claim-as-Premise-Kante [Die technischen Umsetzungsfragen des
+      # BGE sind loesbar] +> <Umsetzbarkeit>, die als Span-Relation in
+      # dieser Richtung nicht ausdrückbar ist.
+      children:
+        - kind: claim
+          id: C-bge-technisch-umsetzbar
+          regex: 'Die technische Umsetzung.*?nicht einfach, aber lösbar\.'
+          labels: [Die technischen Umsetzungsfragen des BGE sind loesbar]

@@ -1,0 +1,15 @@
+/*
+  Logische Rekonstruktion: <Konstruktionsbruch> (Butterwegge, B.1).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Feingliedrige Rekonstruktion (Schluesselargument), ohne Formalisierung:
+  Schluss stuetzt sich auf die Architektur-Metapher (Subsumption unter sie);
+  eine formale Rekonstruktion brachte keinen systematischen Zuwachs.
+*/
+
+<Konstruktionsbruch> {implicit_premises: [3]}
+
+(1) Die Architektur des Wohlfahrtsstaats basiert seit dem 19. Jahrhundert auf Sozialversicherungen, die die Standardlebensrisiken (Krankheit, Alter, Invaliditaet, Arbeitslosigkeit, Pflegebeduerftigkeit) kollektiv absichern, sofern Beitraege gezahlt wurden; steuerfinanzierte Leistungen greift man nur, wenn kein Versicherungsanspruch besteht.  // corpus/position_butterwegge.md:9
+(2) Das BGE ist eine alternative Leistungsart, die mit der Konstruktionslogik dieses auf Sozialversicherungen gegruendeten Wohlfahrtsstaats bricht: Es soll die beitragsbezogenen Versicherungsleistungen durch eine allgemeine Zahlung ohne Beduerftigkeitspruefung ersetzen.  // corpus/position_butterwegge.md:7,9
+(3) Eine Architektur, deren tragende Konstruktionslogik gebrochen und deren Bauweise durch eine alternative ersetzt wird, ist zerstoert.  // implizit
+-- {"from": [1,2,3], "scheme": "Subsumption unter die Architektur-Metapher"} --
+(4) [BGE zerstoert die Wohlfahrtsstaatsarchitektur]: Das BGE wuerde die auf Sozialversicherungen gegruendete Architektur des Wohlfahrtsstaats zerstoeren.

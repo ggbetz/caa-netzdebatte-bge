@@ -1,0 +1,23 @@
+---
+source: corpus/background_morozov-silicon-valley.md
+---
+- kind: section
+  id: S-morozov-einleitung
+  title: "Einleitung: Valley-Bosse als BGE-Verfechter"
+  summary: "Titel, Quellennotiz, Lead und Einstieg: Die Technik-Mogule des Silicon Valley sind die lautstärksten Verfechter eines bedingungslosen Grundeinkommens — einer alten, aber radikalen Idee, die von Rechten wie Linken adoptiert wurde. Die Leitfrage: Wie kam es dazu, wo die Valley-Elite sonst nur davon spricht, wie man Politik am effektivsten zur Strecke bringt?"
+  regex: '^# Das Silicon Valley fordert ein Grundeinkommen - gut so!'
+- kind: section
+  id: S-morozov-uber-als-hobby
+  title: Uber fahren als Hobby
+  summary: "Drei Motive der Valley-Begeisterung für das Grundeinkommen: das marktwirtschaftliche Argument gegen Aufdringlichkeit und Ineffizienz des Sozialstaats (kombiniert mit Abbau öffentlicher Institutionen), die Absicherung gegen einen Aufstand der Technikskeptiker angesichts der Automatisierungswelle und pekuniäre Aussichten in einer Job-hüpfenden Ökonomie („Uber fahren als Hobby“). Dazu die These, dass das Grundeinkommen Tech-Firmen ein progressives Image verschafft, während sie sozialstaatliche Institutionen und Arbeiterrechte aus dem Weg räumen wollen — und der Hinweis auf die Kritik der Ökonomen Vercellone, Fumagalli und Lucarelli am „kognitiven Kapitalismus“."
+  regex: '^## Uber fahren als Hobby'
+- kind: section
+  id: S-morozov-kognitiver-kapitalismus
+  title: Der kognitive Kapitalismus braucht den Sozialstaat
+  summary: "Die Theorie des kognitiven Kapitalismus (Vercellone, Fumagalli, Lucarelli) begründet das Grundeinkommen ökonomisch: Es entschädigt unbezahlte kognitive Leistungen, trägt der kollektiv erbrachten Arbeit Rechnung und verteilt Produktivitätsgewinne weiter, obwohl Tarifverhandlungen und Arbeiterrechte geschwächt wurden. Zwei Grundbedingungen: Der Wohlfahrtsstaat muss reformiert überleben und gestärkt werden (Gesundheit und Bildung als Voraussetzung kreativer Freiheit), und eine fundamentale Steuerreform (Transaktionen, Patente, Rechte an kollektiven Daten) muss das Grundeinkommen finanzieren."
+  regex: '^## Der kognitive Kapitalismus braucht den Sozialstaat'
+- kind: section
+  id: S-morozov-zerstoerung-wohlfahrtsstaat
+  title: Das Silicon Valley will den Wohlfahrtsstaat zerstören
+  summary: "Gegenposition und Fazit: Das Silicon Valley ist nicht wichtigster Fürsprecher, sondern größter Feind des Grundeinkommens — es zahlt minimale Steuern, luzt Daten ab und will den Wohlfahrtsstaat zerstören. Man kann für eine radikale Form des Grundeinkommens oder für den Plattformkapitalismus des prekären Unternehmers plädieren, aber nicht beides zugleich; real droht das hohle Propagieren einer Agenda, die gleichzeitig bekämpft wird, da die Technik-Elite ihr Geld offshore parkt. Mit Quellen- und Autorennotiz."
+  regex: '^## Das Silicon Valley will den Wohlfahrtsstaat zerstören'

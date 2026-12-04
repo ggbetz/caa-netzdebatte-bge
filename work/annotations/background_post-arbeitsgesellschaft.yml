@@ -1,0 +1,28 @@
+---
+source: corpus/background_post-arbeitsgesellschaft.md
+---
+- kind: section
+  id: S-post-arbeits-einleitung
+  title: Einleitung
+  summary: "Titel, Quellennotiz und Lead: Robotisierung, demografischer Wandel und flexiblere Arbeitsverhältnisse verändern die Arbeit — und werden auch unsere soziale Ordnung ändern. Ein Ausblick."
+  regex: '^# Leben in der Post-Arbeitsgesellschaft'
+- kind: section
+  id: S-post-arbeits-automatisierung
+  title: Automatisierung der Arbeit – Chance oder Risiko?
+  summary: "Die digitale Revolution hat die Arbeitswelt erfasst: Industrie 4.0, das Internet der Dinge und kooperative Roboter (KOBOTs) übernehmen Arbeitsprozesse, wobei die Befürchtung besteht, dass Maschinen Arbeitskräfte ersetzen. Eine Oxford-Studie hält fast die Hälfte aller Jobs in den USA für bedroht; Risikoforscher Ortwin Renn sieht jedoch weiterhin Koordinierungs- und Steuerungsbedarf durch Menschenhand und sogar mögliche Aufwertungen; mit Interview-Teaser zu den Ängsten vor der Automatisierung."
+  regex: '^## Automatisierung der Arbeit – Chance oder Risiko\?'
+- kind: section
+  id: S-post-arbeits-entgrenzung
+  title: Entgrenzung von Arbeit und Freizeit – Zwischen Überforderung und Autonomie
+  summary: "Die Digitalisierung lässt die Grenzen zwischen Erwerbstätigkeit und Freizeit zerfließen: Modern digitalisierte Erwerbsformen (Clickworker, Freischaffende, Teilzeitvermieter) setzen keine Bindung an Arbeitgeber und Ort mehr voraus. Doch die scheinbare Freiheit hat Kehrseiten — niedrige Bezahlung, fehlende soziale Absicherung und Einflussmöglichkeiten führen zu prekären Beschäftigungen, einem neuen „Tagelöhnertum“; Gewerkschaftsperspektive von Karl-Heinz Brandl (ver.di): Begleitung der Flexibilisierung, Qualifizierungsangebote und fehlender rechtlicher Rahmen für Plattformarbeit; mit Interview-Teaser zur „Gewerkschaft der Zukunft“."
+  regex: '^## Entgrenzung von Arbeit und Freizeit – Zwischen Überforderung und Autonomie'
+- kind: section
+  id: S-post-arbeits-demografie
+  title: Der demografische Wandel – Wer wird in Zukunft arbeiten?
+  summary: "Die Frage, wie wir in Zukunft arbeiten, wird auch dadurch bestimmt, wer arbeitet: Die Gesellschaft wird immer älter — Folge niedriger Geburtenraten seit den 1970ern und steigender Lebenserwartung; Deutschland ist davon im OECD-Vergleich besonders stark betroffen. Eine Studie der Robert-Bosch-Stiftung rechnet ab 2030 mit einem Rückgang der unter 20-Jährigen um 2,5 Millionen und einem Anstieg der über 65-Jährigen um rund fünf Millionen; Produktivitätssteigerungen und veränderte Erwerbsbiographien gelten als Lösungsszenarien, denn die Sozialsysteme müssen nicht untragbar werden — und 2015 sind laut BAMF rund 1,1 Millionen Geflüchtete nach Deutschland gekommen, viele werden bleiben."
+  regex: '^## Der demografische Wandel – Wer wird in Zukunft arbeiten\?'
+- kind: section
+  id: S-post-arbeits-migration
+  title: Migration als Chance und Zukunftssicherung
+  summary: "Viele Experten aus Wirtschaft und Politik plädieren für mehr Zuwanderung, zunächst mit Blick auf den Fachkräftemangel; Johannes Giesecke hält die möglichst unmittelbare Eingliederung der Migrantinnen und Migranten in den Arbeitsmarkt für entscheidend — Voraussetzung ist das Erlernen der deutschen Sprache, Zugänge Praktika und Einsteigerjobs. Gelänge das, könnte der Arbeitsmarkt von gut ausgebildeten und hoch motivierten Arbeitskräften profitieren; das Szenario setzt jedoch voraus, dass die Gesellschaft den Preis des langwierigen Integrationsprozesses zu zahlen bereit ist; mit Interview-Teaser zum Faktor Demografie."
+  regex: '^## Migration als Chance und Zukunftssicherung'

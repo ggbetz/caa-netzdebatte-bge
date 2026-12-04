@@ -1,0 +1,23 @@
+---
+source: corpus/background_nie-wieder-normal.md
+---
+- kind: section
+  id: S-nie-wieder-normal-einleitung
+  title: "Einleitung: Drei Lebensentwürfe"
+  summary: "Titel, Quellennotiz, Lead und Einführung: Die alten Strukturen (40-Stunden-Woche, digitale Stechuhren, Großraumbüros) bestehen noch, während Digitalisierung die Arbeit verändert und in einer alternden Gesellschaft weniger junge Menschen mehr Versorgung schultern müssen. Drei Lebensentwürfe werden vorgestellt, die arbeitsplatzungebunden, selbstständig und als Digitalnomaden oder Crowdworker/-innen arbeiten — gelebte Haltungen zur Arbeit; die Frage: Wie zukunftsfähig sind ihre Arbeitsmodelle?"
+  regex: '^# Nie wieder "normal" arbeiten!'
+- kind: section
+  id: S-nie-wieder-normal-neues-verstaendnis
+  title: Ein neues Verständnis von Arbeit entwickeln
+  summary: "Patrick Spät will die Gesellschaft zum Umdenken bewegen: Das heutige Verständnis von Arbeit ist grundlegend falsch, der Arbeitsfetisch soll verabschiedet werden. Das „Haus Bartleby“ (Zentrum für Karriereverweigerung) bezeichnet Arbeit, wie wir sie kennen, als Krankheit und Eigentum als Verbrechen und versteht sich als „Lobby der Freien Menschen“; mit Interview-Teaser („Insgeheim streben wir nach Faulheit“, mehr Genossenschaften und kooperatives Arbeiten)."
+  regex: '^## Ein neues Verständnis von Arbeit entwickeln'
+- kind: section
+  id: S-nie-wieder-normal-miese-jobs
+  title: Es gibt keine schlechte Arbeit, sondern nur miese Jobs
+  summary: "Gegenentwurf von Catharina Bruns („Work is not a job“): Für sie ist Arbeit alles — eine Tätigkeit mit Verantwortung und Berufung, kein halbherziger Job. Dass Arbeit als angestellte Erwerbsarbeit wahrgenommen wird, sei ein Fehler; sie glaubt an Selbstständigkeit und Selbstbestimmung und will ihre Arbeit nicht mehr von ihrem Leben trennen; mit Interview-Teaser zur Gründung ihres eigenen Unternehmens."
+  regex: '^## Es gibt keine schlechte Arbeit, sondern nur miese Jobs'
+- kind: section
+  id: S-nie-wieder-normal-beachoffice
+  title: Beachoffice statt Homeoffice
+  summary: "Felicia Hargarten und Marcus Meurer leben als Digitale Nomaden und arbeiten ortsunabhängig mit funktionierendem Internet — Arbeit ist für sie etwas, wofür man brennen muss. Sie haben sich für die selbstbestimmte, aber unsichere Selbstständigkeit entschieden und wollen sie nicht gegen eine Festanstellung tauschen; nur Versicherungssysteme und Verwaltung hinken der gelebten Zukunft der Arbeit hinterher; mit Interview-Teaser zu Vorzügen und Schattenseiten des Modells."
+  regex: '^## Beachoffice statt Homeoffice'

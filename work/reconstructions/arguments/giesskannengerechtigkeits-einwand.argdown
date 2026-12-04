@@ -1,0 +1,18 @@
+/*
+  Logische Rekonstruktion: <Gießkannengerechtigkeits-Einwand> (Butterwegge, Z.13).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Feingliedrige Rekonstruktion (Schluesselargument), ohne Formalisierung:
+  grobkoerniges Subsumptionsargument unter das Aristotelische
+  Gerechtigkeitsprinzip; eine formale Rekonstruktion brachte keinen
+  systematischen Zuwachs.
+  Die Attacke auf [BGE als soziales Buergerrecht] ist in der Rekonstruktion nicht
+  als Widerspruch begruendbar.
+*/
+
+<Gießkannengerechtigkeits-Einwand> {implicit_premises: [3]}
+
+(1) Das BGE funktioniert nach dem Giesskannenprinzip: Auf ungleiche Einkommens- und Vermoegensverhaeltnisse wuerde mit einer Geldzahlung in gleicher Hoehe reagiert.  // corpus/position_butterwegge.md:13
+(2) Gleiches muss gleich und Ungleiches ungleich behandelt werden, soll es gerecht zugehen.  // corpus/position_butterwegge.md:13
+(3) Individuen mit ungleichen Einkommens- und Vermoegensverhaeltnissen sind ungleich zu Behandelnde hinsichtlich der staatlichen Einkommenssicherung.  // implizit
+-- {"from": [1,2,3], "scheme": "Subsumption unter das Aristotelische Gerechtigkeitsprinzip"} --
+(4) [BGE waere ungerecht]: Das BGE waere ungerecht: Es behandelt mit einer einheitlichen Zahlung ungleiche Einkommens- und Vermoegensverhaeltnisse gleich und verfehlt damit die Gerechtigkeit.

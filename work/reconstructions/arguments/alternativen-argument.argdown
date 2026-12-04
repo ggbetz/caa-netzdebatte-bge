@@ -1,0 +1,16 @@
+/*
+  Logische Rekonstruktion: <Alternativen-Argument> (Opielka, A.2).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Lesart nach RFC 0001 D2 (pragmatisches Alternativen-Argument), ohne Formalisierung.
+*/
+
+<Alternativen-Argument> {implicit_premises: [1,2,3]}
+
+(1) Das BGE und die Fortschreibung der Workfare-Agenda — die weitere Verschaerfung der Kopplung von Erwerbsarbeit und Sozialeinkommen — sind die Alternativen kuenftiger Sozialpolitik; eine dritte Option stellt Opielka nicht zur Debatte.  // implizit; Z.11 stellt beide als die Alternativen kuenftiger Sozialpolitik gegenueber // corpus/position_opielka.md:11
+(2) Die Fortschreibung der Workfare-Agenda ist keine akzeptable Zukunft der Sozialpolitik.  // implizit; Z.11 rahmt sie als die zu ueberwindende Option // corpus/position_opielka.md:11
+(3) Wenn von den von einem Autor dargestellten Alternativen alle bis auf eine nicht akzeptabel sind, sollte die Gesellschaft die uebrigbleibende realisieren.  // implizit; Ausschluss-Praemisse
+-- {"from": [1,2,3], "scheme": "Ausschluss-Argument (pragmatische Alternativen-Struktur, RFC 0001 D2)"} --
+(4) Die Gesellschaft sollte das BGE als Strukturinnovation realisieren, die die weitgehend erwerbsbezogene Logik des bisherigen Sozialstaats veraendert.  // corpus/position_opielka.md:11
+(5) Ein allgemeines, gleiches Grundeinkommen macht den gesellschaftlichen Reichtum allen Mitgliedern unmittelbar zugaenglich.  // corpus/position_opielka.md:5,17
+-- {"from": [4,5], "scheme": "praktischer Syllogismus"} --
+(6) [Opielka-These]: Die Gesellschaft sollte allen Mitgliedern ueber ein allgemeines, gleiches Grundeinkommen unmittelbare Teilhabe am gesellschaftlichen Reichtum sichern.

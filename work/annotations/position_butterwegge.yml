@@ -1,0 +1,150 @@
+---
+source: corpus/position_butterwegge.md
+---
+- kind: section
+  id: S-butterwegge-einleitung
+  title: "Einleitung: BGE-Varianten, Nutznießer und Konstruktionsbruch"
+  summary: "Titel, Quellennotiz, Lead und Einführung: das BGE in seinen Varianten (Bürger-/Existenzgeld, Sozialdividende, negative Einkommensteuer), ohne Bedürftigkeitsprüfung für Inländer gezahlt; reale Nutznießer wären Transferleistungsbezieher und ihre Netzwerke. Kernthese: Das BGE bricht mit der Konstruktionslogik des Wohlfahrtsstaats und würde seine Architektur zerstören, die seit dem 19. Jahrhundert auf Sozialversicherungen (Krankheit, Alter, Invalidität, Arbeitslosigkeit, Pflege) basiert, während steuerfinanzierte Leistungen (ALG II, Sozialhilfe) nur letztes Rückgrat sind."
+  regex: '^# Das bedingungslose Grundeinkommen zerstört den Wohlfahrtsstaat'
+  children:
+    # Karte: [Butterwegge-These] fasst B.1 bis B.3 zusammenfassend; der Text
+    # anchor ist das Lead-Fazit der Einleitung.
+    - kind: claim
+      id: C-butterwegge-these
+      regex: 'Das Bedingungslose Grundeinkommen ist eine Utopie\..*?findet Christoph Butterwegge\.'
+      labels: [Butterwegge-These]
+    - kind: argument
+      id: A-konstruktionsbruch
+      regex: 'Es handelt sich beim BGE um eine alternative Leistungsart.*?zurückgreifen\.'
+      supports: [C-bge-zerstoert-architektur]
+      labels: [Konstruktionsbruch]
+      children:
+        - kind: claim
+          id: C-bge-zerstoert-architektur
+          regex: 'Es handelt sich beim BGE um eine alternative Leistungsart.*?Struktur zerstören würde\.'
+          # RFC 0002 Kante 3: Die direkte Unterstuetzung auf
+          # C-butterwegge-these wurde gestrichen (einzelner Konjunkt
+          # impliziert die viergliedrige Konjunktion nicht); der
+          # Architektur-Claim ist nun Praemisse des konstruierten
+          # Bruecken-Arguments <Butterwegges Gesamturteil>
+          # ([BGE zerstoert die Wohlfahrtsstaatsarchitektur] <+
+          # <Butterwegges Gesamturteil> <+ [Butterwegge-These]).
+          # Grenzueberschreitende Argument-Kanten sind im
+          # Annotationsschema nicht ausdrückbar.
+          labels: [BGE zerstoert die Wohlfahrtsstaatsarchitektur]
+- kind: section
+  id: S-butterwegge-giesskannenprinzip
+  title: Das Gießkannenprinzip funktioniert nicht
+  summary: "Drei Haupteinwände gegen das BGE: der Gerechtigkeitseinwand (gleiche Zahlung nach dem Lebensmodell eines reichen Müßiggängers auf ungleiche Einkommens- und Vermögensverhältnisse, obwohl Gleiches gleich und Ungleiches ungleich behandelt werden muss), das Finanzierungsdilemma (volle Allgemeinheit übersteigt den Bundeshaushalt um ein Mehrfaches und verweist das BGE ins Reich der Utopie; sonst Abzug bei Wohlhabenden, womit es weder allgemein noch bedingungslos ist) und die Unmöglichkeit, die Bedürftigkeitsprüfung abzuschaffen (das Finanzamt träte an die Stelle des Jobcenters)."
+  regex: '^## Das Gießkannenprinzip funktioniert nicht'
+  children:
+    - kind: section
+      id: S-butterwegge-gerechtigkeitseinwand
+      title: Gerechtigkeitseinwand
+      summary: "Das BGE soll den Armen nützen, ist aber nach dem Lebensmodell eines reichen Müßiggängers konstruiert und funktioniert nach dem Gießkannenprinzip: Auf ungleiche Einkommens- und Vermögensverhältnisse würde mit einer gleichen Geldzahlung reagiert, obwohl Gerechtigkeit verlangt, Gleiches gleich und Ungleiches ungleich zu behandeln."
+      regex: '^Das bedingungslose Grundeinkommen soll den Armen nützen'
+      children:
+        # Karte: <Gießkannengerechtigkeits-Einwand> greift [BGE als soziales
+        # Buergerrecht] im Opielka-Text an; grenzueberschreitende Kanten
+        # nicht annotierbar. Die Unterstuetzung zielt auf den Schluss-Claim
+        # [BGE waere ungerecht] (Karte: <Gießkannengerechtigkeits-Einwand>
+        # <+ [BGE waere ungerecht]). Der Schluss-Claim ist eine
+        # rekonstruierte Paraphrase („Das BGE waere ungerecht: Es behandelt
+        # mit einer einheitlichen Zahlung ungleiche Einkommens- und
+        # Vermoegensverhaeltnisse gleich"); der Span ist die
+        # naechstliegende wortwoertliche Passage.
+        - kind: argument
+          id: A-giesskannengerechtigkeit
+          regex: 'Das bedingungslose Grundeinkommen soll den Armen nützen.*?soll es gerecht zugehen\.'
+          supports: [C-bge-waere-ungerecht]
+          labels: [Gießkannengerechtigkeits-Einwand]
+          children:
+            - kind: claim
+              id: C-bge-waere-ungerecht
+              regex: 'Auf ungleiche Einkommens- und Vermögensverhältnisse würde mit einer Geldzahlung in gleicher Höhe reagiert.*?soll es gerecht zugehen\.'
+              labels: [BGE waere ungerecht]
+    - kind: section
+      id: S-butterwegge-finanzierungsdilemma
+      title: Finanzierungsdilemma
+      summary: "Dilemma der Finanzierung: Entweder erhält jeder Bürger das Grundeinkommen unabhängig von Einkommen und Vermögen — dann müssten Finanzmassen bewegt werden, die den Bundeshaushalt (ca. 300 Mrd. Euro) um ein Mehrfaches übersteigen, die öffentliche Armut vermehren und das BGE per se ins Reich der Utopie verweisen; zudem erhielten Milliardäre „Peanuts“, während etwa Schwerstbehinderte mehr nötig hätten."
+      regex: '^Außerdem stellt die Finanzierung des Grundeinkommens'
+      children:
+        # Karte: <Finanzierungsdilemma> greift zudem [BGE als
+        # soziales Buergerrecht] im Opielka-Text an; grenzueberschreitende
+        # Kanten nicht annotierbar. Die Unterstuetzung zielt auf den
+        # Schluss-Claim [BGE nicht zugleich finanzierbar und gerecht]
+        # (Karte: <Finanzierungsdilemma> <+ [BGE nicht zugleich
+        # finanzierbar und gerecht]). Der Schluss-Claim ist eine
+        # rekonstruierte Paraphrase; der Span ist die naechstliegende
+        # wortwoertliche Passage (erstes Horn: Finanzmasse, zweites:
+        # Ungleichbehandlung von Schwerstbehinderten).
+        - kind: argument
+          id: A-finanzierungsdilemma
+          regex: 'Außerdem stellt die Finanzierung des Grundeinkommens.*?viel nötiger hätten\.'
+          supports: [C-bge-nicht-finanzierbar-und-gerecht]
+          labels: [Finanzierungsdilemma]
+          children:
+            - kind: claim
+              id: C-bge-nicht-finanzierbar-und-gerecht
+              regex: 'In diesem Fall müssten riesige Finanzmassen bewegt werden.*?viel nötiger hätten\.'
+              labels: [BGE nicht zugleich finanzierbar und gerecht]
+    - kind: section
+      id: S-butterwegge-beduerftigkeitspruefung
+      title: Bedürftigkeitsprüfung lässt sich nicht abschaffen
+      summary: "Wird das Grundeinkommen Wohlhabenden nicht gezahlt bzw. bei der Steuererhebung wieder abgezogen, ist es weder allgemein noch bedingungslos, und die Prüfung der Einkommens- und Vermögensverhältnisse entfällt nicht: in jedem Einzelfall müsste geprüft werden, ob Anspruchsvoraussetzungen durch anderweitige Einkünfte verwirkt sind — das Finanzamt träte an die Stelle des Jobcenters."
+      regex: '^Alternativ bekommen wohlhabende und reiche Bürger'
+      children:
+        # Karte (R1-minor): Die Angriffs-Kante <Beduerftigkeitspruefung
+        # bleibt> -> [BGE als soziales Buergerrecht] (Opielka-Text) wurde
+        # bewusst gestrichen — es besteht keine Relation mehr. Grenz-
+        # ueberschreitende Kanten sind ohnehin nicht annotierbar. Karte:
+        # <Beduerftigkeitspruefung bleibt> <+
+        # <Finanzierungsdilemma> (serielle Kante, zweites Horn des
+        # Dilemmas, Z.15/17). Der Schluss-Claim [Allgemein-bedingungsloses
+        # BGE nicht verwirklichbar] ist eine rekonstruierte Paraphrase;
+        # der Span ist die naechstliegende wortwoertliche Passage (Text:
+        # „weder allgemein und bedingungslos", Karte: „noch").
+        - kind: argument
+          id: A-beduerftigkeitspruefung-bleibt
+          regex: 'Alternativ bekommen wohlhabende und reiche Bürger.*?an die Stelle des Jobcenters\.'
+          supports: [C-bge-nicht-verwirklichbar, A-finanzierungsdilemma]
+          labels: [Beduerftigkeitspruefung bleibt]
+          children:
+            - kind: claim
+              id: C-bge-nicht-verwirklichbar
+              regex: 'Alternativ bekommen wohlhabende und reiche Bürger.*?weder allgemein und bedingungslos\.'
+              labels: [Allgemein-bedingungsloses BGE nicht verwirklichbar]
+            # [Abstufungsvariante weder allgemein noch bedingungslos] wurde mit
+            # C-bge-nicht-verwirklichbar verschmolzen (M7-Konsolidierung,
+            # Nahe-Dublette aus B:17); der Span oben deckt Z.17 ab — kein
+            # eigenes Item noetig.
+- kind: section
+  id: S-butterwegge-arbeit
+  title: Arbeit bedeutet mehr als finanzielle Absicherung
+  summary: "Soziale Sicherung kann nicht von der Erwerbsarbeit entkoppelt werden, da sie darauf basiert; allenfalls können Teile der Bevölkerung ohne Arbeit leben, solange andere für sie arbeiten und den erzeugten Reichtum teilen. Auch materiell besser abgesicherte Erwerbslose blieben sozial ausgegrenzt, denn in einer Arbeitsgesellschaft hängen Lebenszufriedenheit, sozialer Status und Selbstwertgefühl an der Berufstätigkeit."
+  regex: '^## Arbeit bedeutet mehr als finanzielle Absicherung'
+  children:
+    # Karte: D4-Split — der Textabschnitt traegt zwei Argumente:
+    # <Sicherung basiert auf Erwerbsarbeit> (oekonomische Entkopplung,
+    # unterstuetzt [BGE zerstoert die Wohlfahrtsstaatsarchitektur]) und
+    # <Arbeit als Status- und Sinnquelle> (unterstuetzt den Schluss-Claim
+    # [Soziale Ausgrenzung bleibt]).
+    - kind: argument
+      id: A-sicherung-basiert-erwerbsarbeit
+      regex: 'Man kann die soziale Sicherung nicht von der Erwerbsarbeit entkoppeln.*?mit ihnen teilen\.'
+      supports: [C-bge-zerstoert-architektur]
+      labels: [Sicherung basiert auf Erwerbsarbeit]
+    # Karte: <Arbeit als Status- und Sinnquelle> <+ [Soziale Ausgrenzung
+    # bleibt]. Der Schluss-Claim ist im Text fast wortwoertlich; die
+    # implizite dialektische Praemisse (Teilhabe-Zusage) ist in der
+    # Rekonstruktion arbeit-als-status-und-sinnquelle geklaert.
+    - kind: argument
+      id: A-arbeit-status-sinn
+      regex: 'Selbst wenn Erwerbslose durch ein Grundeinkommen materiell besser abgesichert wären.*?Selbstwertgefühl an der Berufstätigkeit\.'
+      supports: [C-soziale-ausgrenzung-bleibt]
+      labels: [Arbeit als Status- und Sinnquelle]
+      children:
+        - kind: claim
+          id: C-soziale-ausgrenzung-bleibt
+          regex: 'Selbst wenn Erwerbslose durch ein Grundeinkommen materiell besser abgesichert wären.*?Ausgrenzung bestehen\.'
+          labels: [Soziale Ausgrenzung bleibt]

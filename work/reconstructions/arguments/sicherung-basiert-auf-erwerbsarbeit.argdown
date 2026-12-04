@@ -1,0 +1,17 @@
+/*
+  Logische Rekonstruktion: <Sicherung basiert auf Erwerbsarbeit> (Butterwegge, Z.21).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Oekonomisches Entkopplungs-Argument, parallel zu <Konstruktionsbruch> (RFC 0001 D4);
+  Grobe Rekonstruktion (Nebenargument), ohne Formalisierung.
+  Schluss trifft verbatim auf den Claim-Knoten [BGE zerstoert die
+  Wohlfahrtsstaatsarchitektur] (wie <Konstruktionsbruch>); kein eigener
+  Schluss-Claim noetig.
+*/
+
+<Sicherung basiert auf Erwerbsarbeit> {implicit_premises: [2,3]}
+
+(1) Die soziale Sicherung basiert auf Erwerbsarbeit und laesst sich nicht von ihr entkoppeln: Erwerbslose koennen allenfalls leben, solange andere fuer sie arbeiten und den erzeugten Reichtum mit ihnen teilen.  // corpus/position_butterwegge.md:21
+(2) Das BGE loest diese Kopplung auf: Es sichert alle Mitglieder unabhaengig von Erwerbsarbeit ab.  // implizit; aus der Bestimmung des BGE als Einkommen unabhaengig von Leistung (corpus/position_opielka.md:17), das der Einwand bei Butterwegge als aufloesende Kopplung voraussetzt
+(3) Eine Architektur, deren tragende Basis aufgeloest wird, ist zerstoert.  // implizit; parallel zu (3) in konstruktionsbruch.argdown
+-- {"from": [1,2,3], "scheme": "Subsumption unter die Architektur-Metapher (parallel zu <Konstruktionsbruch>)"} --
+(4) [BGE zerstoert die Wohlfahrtsstaatsarchitektur]: Das BGE wuerde die auf Sozialversicherungen gegruendete Architektur des Wohlfahrtsstaats zerstoeren.

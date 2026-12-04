@@ -1,0 +1,48 @@
+---
+source: corpus/background_arbeit-per-click.md
+---
+- kind: section
+  id: S-click-einleitung
+  title: "Einleitung: Interview mit Jan Marco Leimeister"
+  summary: "Titel, Quellennotiz und Lead: Das Arbeiten in der Crowd wird immer populärer, mitmachen kann jeder mit Internetanschluss; Professor Jan Marco Leimeister erklärt, warum die Sozialsysteme auf diese Form der Arbeit nicht vorbereitet sind und was von Unternehmen zu verlangen ist."
+  regex: '^# Arbeit per Click: das Potenzial der Crowd nutzen'
+- kind: section
+  id: S-click-begriffsklaerung
+  title: "Begriffsklärung: Crowdsourcing und Crowdwork"
+  summary: "Definitionen: Crowdsourcing als neues Prinzip der Arbeitsorganisation, bei dem Unternehmen oder Privatpersonen Aufgaben online an eine anonyme Menge auslagern (Beispiel NABU-Vogelzählung); Crowdwork als bezahlte Variante digitaler Erwerbsarbeit auf IT-basierten Plattformen, haupt- oder nebenberuflich (Beispiel Testbirds.de). Mit Video-Teaser und Bildunterschrift zu Claudia Pelzer: Das Clickworking ist eine riesige Herausforderung für den Sozialstaat, weil die mit dem Normalarbeitsverhältnis einhergehenden sozialen Absicherungen fehlen."
+  regex: '^\*\*Redaktion:\*\* Herr Leimeister, was genau ist "Crowdworking"'
+- kind: section
+  id: S-click-verbreitung-einsatz
+  title: Verbreitung und unternehmerischer Einsatz von Crowdwork
+  summary: "Bestand und Wachstum: Allein auf großen internationalen Plattformen sind mehrere Tausend deutschsprachige Crowdworker registriert, die Zahl wächst weiter, und Menschen aus nahezu allen gesellschaftlichen Schichten arbeiten in der Crowd. Motive der Unternehmen sind schneller und flexiblerer Zugriff auf Arbeitskräfte und Kompetenzen durch Zerlegung und Standardisierung von Aufgaben; Einsatzbereiche reichen von Softwaretests (Microsoft) über Autodesign (Local Motors) bis zu Prognosealgorithmen (Netflix) — das wirtschaftliche Potenzial ist enorm."
+  regex: '^\*\*Wie viele Crowdworker gibt es in Deutschland'
+- kind: section
+  id: S-click-anreize
+  title: Anreize für Crowdworker
+  summary: "Trotz schlechten Rufs (niedrige Bezahlung, kaum Schutz) ist Crowdwork für die Worker interessant: Der Zugang zur Arbeit ist einfach, jeder mit Internetzugang kann teilnehmen, die Aufgaben lassen sich flexibel und unabhängig einteilen, und die Bearbeitung einzelner Aufträge ist frei gestaltbar. Zugleich kritische Fragen zur Entgrenzung von Arbeit und zum kollaborativen Trend in der Crowd; mit Verweis auf ein Video zu den Klickarbeiter/-innen."
+  regex: '^\*\*Crowdworking haftet ein eher schlechter Ruf an'
+- kind: section
+  id: S-click-nachteile
+  title: "Nachteile: Entlohnung und Überwachung"
+  summary: "Für Crowdworker besteht das Risiko sehr geringer Entlohnung; angesichts der Heterogenität der Plattformen und ihrer Steuerungsmechanismen drohen zudem Überwachung und Leistungskontrolle über digitale Spuren — meist per Screenshots oder Tastenanschlagsaufzeichnung, oft ohne Bewusstsein der Worker, die diese Tools teils selbst als Rechtfertigungsinstrument gegenüber Auftraggebern sehen."
+  regex: '^\*\*Welche Nachteile hat das Crowdworking\?'
+- kind: section
+  id: S-click-faire-spielregeln
+  title: "Forderungen: Faire Spielregeln"
+  summary: "Zentrale Herausforderung: faire Spielregeln definieren, die es Unternehmen erlauben, von Crowdsourcing zu profitieren und gleichzeitig gute und faire Arbeitsbedingungen für Crowdworker zu ermöglichen — ein klarer Gestaltungsauftrag, der im konstruktiven Dialog zu erarbeiten ist."
+  regex: '^\*\*Welche Forderungen lassen sich daraus ableiten\?'
+- kind: section
+  id: S-click-interessenvertretung
+  title: Interessenvertretung der Crowdworker
+  summary: "Gewerkschaftliche Fragen wie soziale Sicherung und rechtliche Faktoren sind für Crowdwork bisher nicht eindeutig spezifiziert, Mitbestimmungsmöglichkeiten unerforscht und plattformspezifisch; eine unreflektierte Übertragung traditioneller Positionen ist daher nicht sinnvoll. Doch laut Studien wünscht die Crowd eine Interessenvertretung (Designaufgaben: fast 70 Prozent); angesichts des ergebnisorientierten Wettbewerbs („winner takes it all“) kann es relevant sein, die Crowd durch Vorteilsargumentation für eine Mitgliedschaft zu gewinnen."
+  regex: '^\*\*Bei Crowdwork handelt es sich zunächst ja um atypische Beschäftigung'
+- kind: section
+  id: S-click-europaeische-regulierung
+  title: Politische Rahmenbedingungen und europäische Regulierung
+  summary: "Politik und Gesetzgebung haben sich mit den Besonderheiten von Crowdwork noch nicht hinreichend befasst; ein gesetzliches Rahmenwerk kann zu fairen Arbeitsbedingungen beitragen. Viele bestehende Gesetze und Regelungen (etwa für arbeitnehmerähnliche Selbständigkeit) sind bereits auf Crowdwork anwendbar — eine politische Debatte kann aufzeigen, welche Mittel vorhanden sind, aber nur dort, wo keine fairen Spielregeln vorliegen. Weil die Tragweite der neuen digitalen Erwerbsarbeit nicht mehr exklusiv national diskutiert werden kann, muss sie auf europäischer Ebene angegangen und ein umfassendes gesellschaftliches Bewusstsein geschaffen werden."
+  regex: '^\*\*Unsere Sozial- und Absicherungssysteme scheinen nicht'
+- kind: section
+  id: S-click-code-of-conduct
+  title: Code of Conduct und Unternehmerverantwortung
+  summary: "Der Code of Conduct des Deutschen Crowdsourcing-Verbands ist ein Schritt in die richtige Richtung: Externe Crowdsourcing-Anbieter haben ein Interesse an fairen Bedingungen, denn sie wollen mit guten und motivierten Crowdworkern zusammenarbeiten. Auftraggeber können faire Plattformen bevorzugen; Unternehmen können Aufgabendesign, Arbeitsanweisungen und Feedbackqualität optimieren sowie die Kommunikation verbessern — je besser strukturiert die Auslagerung, desto reibungsloser die Initiative und desto einfacher für den einzelnen Crowdworker. Mit Autorennotiz „Über Jan Marco Leimeister“."
+  regex: '^\*\*Der Deutsche Crowdsourcing-Verband hat seinerseits einen Code of Conduct'

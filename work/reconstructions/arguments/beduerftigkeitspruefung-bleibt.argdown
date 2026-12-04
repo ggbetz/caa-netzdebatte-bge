@@ -1,0 +1,16 @@
+/*
+  Logische Rekonstruktion: <Beduerftigkeitspruefung bleibt> (Butterwegge, zweites Horn des Finanzierungs-Dilemmas, Z.15-17).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Grobe Rekonstruktion (Nebenargument), ohne Formalisierung.
+*/
+
+<Beduerftigkeitspruefung bleibt> {implicit_premises: [3,5]}
+
+(1) In der Abstufungsvariante bekommen wohlhabende und reiche Buerger das Grundeinkommen nicht bzw. es wird ihnen im Rahmen der Steuererhebung wieder abgezogen.  // corpus/position_butterwegge.md:17
+(2) Dann muesste in jedem Einzelfall herausgefunden werden, ob die Anspruchsvoraussetzungen nicht durch (verdeckte) anderweitige Einkuenfte verwirkt sind: Die Pruefung der Einkommens- und Vermoegensverhaeltnisse wuerde nicht entfallen, das Finanzamt traete an die Stelle des Jobcenters, und die Gewaehrung des Grundeinkommens hinge von dieser Pruefung ab.  // corpus/position_butterwegge.md:17
+(3) Eine Leistung, deren Gewaehrung von der Pruefung der Einkommens- und Vermoegensverhaeltnisse abhaengt, ist weder allgemein noch bedingungslos.  // implizit
+-- {"from": [1,2,3], "scheme": "Konsequenz-Argument (zweites Horn des Finanzierungs-Dilemmas)"} --
+(4) In der Abstufungsvariante waere das BGE weder allgemein noch bedingungslos.
+(5) Die Abstufungsvariante ist, da die volle Allgemeinheit nicht finanzierbar ist, die realistische Verwirklichungsform des BGE.  // implizit; Anschluss an Z.15 („Entweder", „Utopie") und Z.17 („Alternativ")
+-- {"from": [4,5], "scheme": "Anwendung auf die realistische Verwirklichung"} --
+(6) [Allgemein-bedingungsloses BGE nicht verwirklichbar]: Die Beduerftigkeitspruefung bleibt: Ein real verwirklichtes BGE waere weder allgemein noch bedingungslos — das allgemeine, bedingungslose Grundeinkommen der Befuerworter ist so nicht zu verwirklichen.

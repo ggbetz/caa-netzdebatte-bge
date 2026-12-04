@@ -1,0 +1,35 @@
+/*
+  Logische Rekonstruktion: <Rechtebasierte Begruendung> (Opielka, A.3).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Feingliedrige Rekonstruktion (Schluesselargument), formalisiert (SMT-LIB).
+
+  Formalisierung: Die Subsumtion schliesst auf der Ebene der Einkommens-
+  regelung: Praemisse (2) (implizit) ist deshalb vom Recht auf die regelung
+  umgestellt, die es gewaehrt (systematisch vor exegetisch; die Konklusion
+  spricht das BGE selbst als Grundrecht an). "Unabhaengig von Leistung und
+  Herkunft" ist in das Praedikat GewaehrtEinkommenUnabhaengig aufgenommen,
+  weil Praemisse (2) es im Antezedens fuehrt.
+*/
+
+<Rechtebasierte Begruendung> {implicit_premises: [2]}
+
+(1) Ein Grundeinkommen gewaehrt jedem Mitglied der Gesellschaft ein Recht auf ein existenzsicherndes Einkommen, unabhaengig von Leistung und Herkunft.  // corpus/position_opielka.md:17 („allen Bürgern als Grundrecht garantiert")
+{
+  formula: "(forall ((m Mitglied)) (GewaehrtEinkommenUnabhaengig bge m))"
+  declarations:
+    "(declare-sort Regelung)": "Regelungen der Einkommenssicherung"
+    "(declare-const bge Regelung)": "das Grundeinkommen (BGE)"
+    "(declare-sort Mitglied)": "Mitglieder der Gesellschaft"
+    "(declare-fun GewaehrtEinkommenUnabhaengig (Regelung Mitglied) Bool)": "die Regelung gewährt m ein Recht auf ein existenzsicherndes Einkommen, unabhängig von Leistung und Herkunft"
+}
+(2) Eine Regelung der Einkommenssicherung, die jedem Mitglied der Gesellschaft ein Recht auf ein existenzsicherndes Einkommen unabhaengig von Leistung und Herkunft gewaehrt, ist ein soziales Buergerrecht (Grundrecht).  // implizit; aus der Menschenrechtsorientierung der Idee (corpus/position_opielka.md:17)
+{
+  formula: "(forall ((x Regelung)) (=> (forall ((m Mitglied)) (GewaehrtEinkommenUnabhaengig x m)) (SozialesGrundrecht x)))"
+  declarations:
+    "(declare-fun SozialesGrundrecht (Regelung) Bool)": "die Regelung ist ein soziales Bürgerrecht (Grundrecht: das Recht auf ein existenzsicherndes Einkommen, das jedes Mitglied unabhängig von Leistung und Herkunft beanspruchen kann)"
+}
+-- {"from": [1,2], "scheme": "Subsumption unter den Begriff des sozialen Grundrechts"} --
+(3) [BGE als soziales Buergerrecht]: Ein Grundeinkommen ist ein Grundrecht: das Recht auf ein existenzsicherndes Einkommen, das jedes Mitglied der Gesellschaft unabhaengig von Leistung und Herkunft beanspruchen kann.
+{
+  formula: "(SozialesGrundrecht bge)"
+}

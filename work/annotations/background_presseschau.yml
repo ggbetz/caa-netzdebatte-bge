@@ -1,0 +1,18 @@
+---
+source: corpus/background_presseschau.md
+---
+- kind: section
+  id: S-presseschau-einleitung
+  title: "Einleitung: Presseschau"
+  summary: "Titel, Quellennotiz und Lead: Am Bedingungslosen Grundeinkommen scheiden sich die Geister — uneingeschränkte Selbstverwirklichung oder Abhängigkeit vom Staat; die Presseschau dokumentiert das öffentliche Für und Wider."
+  regex: '^# Presseschau: Das Bedingungslose Grundeinkommen'
+- kind: section
+  id: S-presseschau-traeumer-gruender
+  title: Träumer und Gründer
+  summary: "Befürworter-Seite: Götz W. Werner versteht das Grundeinkommen als Vertrauensvorschuss; Telekom-Chef Höttges sieht darin die Grundlage für ein menschenwürdiges Leben und schlägt die Finanzierung über die Besteuerung der Gewinne großer Internetkonzerne vor. Michael Bohmeyer hat die Vision teilweise umgesetzt (Crowdfunding für 1.000 Euro monatlich); weitere Berichte von ze.tt und Süddeutsche Zeitung über Wirkungsfragen."
+  regex: '^## Träumer und Gründer'
+- kind: section
+  id: S-presseschau-gegenwind-erfahrungen
+  title: Gegenwind und internationale Erfahrungen
+  summary: "Kritiker-Seite und internationale Perspektive: FAZ-Journalist Rainer Hank lehnt das Grundeinkommen ab — Menschen bräuchten bezahlte Arbeit, deren Wertschätzung sich im Lohn spiegele, und Knappheit mache kreativ und produktiv. In der Schweiz betont Minsch die drohende Abhängigkeit der Bürger vom Staat (gegen Häni); US-Medien berichten positiv; in Finnland äußern sich Rehn und Sipilä wohlwollend zu einer Testversion; Experimente gab es in Kanada und Namibia."
+  regex: '^## Gegenwind und internationale Erfahrungen'

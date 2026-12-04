@@ -1,0 +1,23 @@
+---
+source: corpus/background_muench-umbrueche.md
+---
+- kind: section
+  id: S-muench-einleitung
+  title: "Einleitung: Verflüssigung der Arbeitsverhältnisse"
+  summary: "Titel, Quellennotiz, Lead und Einführung: Trend- und Zukunftsforscher/-innen beobachten einen fundamentalen Wandel der Rolle der Arbeitnehmer/-innen und des Verhältnisses zur Arbeit, der die Funktion der Arbeit als soziales Bindeglied in Frage stellen könnte. Stimmensammlung (Lobo: „Verflüssigung der Arbeitsverhältnisse“, Schulz-Montag: Auflösung des Normalarbeitsverhältnisses zugunsten atypischer Beschäftigung) unter Einfluss von Digitalisierung, Globalisierung und demografischem Wandel; mit Interview-Teaser zu einem „epochalen Wandel“ hin zur Tätigkeitsgesellschaft."
+  regex: '^# Umbrüche: Arbeit war gestern, oder\?'
+- kind: section
+  id: S-muench-alte-modelle-wanken
+  title: Alte Modelle geraten ins Wanken
+  summary: "Klassische Beschäftigungsfelder geraten durch Digitalisierung und Automatisierung unter Druck: geringer qualifizierte und zunehmend kognitive Berufe, Sachbearbeitung, Lager- und Lokführer, aber auch administrative und kreative Berufe (algorithmisch erzeugte Nachrichten). Die Bewertung dieser Entwicklung ist offen — dahinter stehen soziale Aushandlungsprozesse, wie die verbleibende Arbeit neu und gerecht verteilt wird."
+  regex: '^## Alte Modelle geraten ins Wanken'
+- kind: section
+  id: S-muench-neues-prekariat
+  title: Ein neues Prekariat?
+  summary: "Crowdworking-Plattformen: Auf internationalen Plattformen bieten bereits über eine Million Menschen ihre Arbeitskraft an, von digitaler Kleinarbeit bis zu anspruchsvollen Projekten bei stark variierendem Lohn. Ein Modell zum Lebensunterhalt ist das hierzulande noch nicht; der Raum ist unreguliert und nicht an gültiges Arbeitsrecht gebunden, die Plattformbetreiber bestimmen die Regeln, unbezahlte Arbeit kommt vor, und Verdienste können unter das Mindestlohnniveau fallen. Mit Interview-Teaser zu Claudia Pelzer (Herausforderung für den Sozialstaat) und Empfehlungen von Leimeister zur Übertragung bestehender Regelungen auf Crowdworker."
+  regex: '^## Ein neues Prekariat\?'
+- kind: section
+  id: S-muench-lohn-ohne-arbeit
+  title: Lohn ohne Arbeit
+  summary: "Das Bedingungslose Grundeinkommen als radikaler Neuerungsvorschlag in der Debatte um gute Arbeit und gerechten Lohn: Der Staat überweist eine feste Summe an alle, egal ob arbeitslos oder Millionär, Sozialleistungen wie das Arbeitslosengeld würden wegfallen. Das finnische Experiment („Light-Version“ für 10.000 Haushalte mit 1.000 Euro monatlich) und die Schweizer Abstimmung; Befürworter wie Opielka sehen Bürokratieabbau und Eigenverantwortung, Kritiker wie Butterwegge zerstörte Sozialsystem-Erfolge und fehlende Anreize. Die BGE-Debatte verläuft quer zu den üblichen politischen Trennlinien (Häni/Kovce). Mit Ausblick auf die Experimente in der Schweiz und Finnland."
+  regex: '^## Lohn ohne Arbeit'

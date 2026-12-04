@@ -1,19 +1,263 @@
 /*
-  Argument map: central claims, argument gists, dialectical structure.
+  Argument map: zentrale Claims, Argument-Gists, dialektische Struktur.
   Owned by: mapper. Included from main.argdown.
-  Reference example: method/examples/censorship/reconstructions/map.argdown
+  Current state: Die Knoten <Grundrechte sichern>, <Butterwegges Gesamturteil>
+  und [Die Selektionsproblematik ist ein spezifischer Einwand gegen das BGE]
+  sind konstruiert
+  ohne annotierten Span (no span; der Annotator annotiert keine erfundenen
+  Spans). Konnektivitaet ist gemaess RFC 0003 qualifiziert.
 */
 
 /*******************************/
-/***      Central Claims     ***/
+/***      Zentrale Claims    ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+// Hauptthese Opielka (A.1 bis A.4)
+[Opielka-These]: Die Gesellschaft sollte allen Mitgliedern ueber ein allgemeines, gleiches Grundeinkommen unmittelbare Teilhabe am gesellschaftlichen Reichtum sichern.
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "C-opielka-these"
+}
+
+// Kernthese Opielka (A.3)
+[BGE als soziales Buergerrecht]: Ein Grundeinkommen ist ein Grundrecht: das Recht auf ein existenzsicherndes Einkommen, das jedes Mitglied der Gesellschaft unabhaengig von Leistung und Herkunft beanspruchen kann.
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "C-bge-soziales-buergerrecht"
+}
+
+// Kernthese Butterwegge (B.1)
+[BGE zerstoert die Wohlfahrtsstaatsarchitektur]: Das BGE wuerde die auf Sozialversicherungen gegruendete Architektur des Wohlfahrtsstaats zerstoeren.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-bge-zerstoert-architektur"
+}
+
+// Hauptthese Butterwegge (B.1 bis B.3, zusammenfassend)
+[Butterwegge-These]: Das BGE zerstoert die Architektur des Wohlfahrtsstaats, ist ungerecht, nicht finanzierbar und entkoppelt zu Unrecht soziale Sicherung von Erwerbsarbeit.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-butterwegge-these"
+}
+
+/* Schluss-Claims der Rekonstruktionen (Wortlaut des jeweiligen Schlusses) */
+
+// Schluss von <Gießkannengerechtigkeits-Einwand> (Butterwegge Z.13)
+[BGE waere ungerecht]: Das BGE waere ungerecht: Es behandelt mit einer einheitlichen Zahlung ungleiche Einkommens- und Vermoegensverhaeltnisse gleich und verfehlt damit die Gerechtigkeit.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-bge-waere-ungerecht"
+}
+
+// Schluss von <Finanzierungsdilemma> (Butterwegge Z.15/17)
+[BGE nicht zugleich finanzierbar und gerecht]: Das BGE ist in keiner Variante zugleich finanzierbar und gerecht.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-bge-nicht-finanzierbar-und-gerecht"
+}
+
+// Praemisse (1) von <Umsetzbarkeit> (Opielka Z.21); annotierter Span
+// (C-bge-technisch-umsetzbar) traegt diesen Wortlaut — Label-Umbenennung
+// durch Rekonstruktions-CR, Annotation-Label weicht ab
+[Die technischen Umsetzungsfragen des BGE sind loesbar]: Die technischen Umsetzungsfragen des BGE — das Verhältnis zum Arbeitsmarkt (Kombilohn) und zu anderen Sozialleistungen (Rente u.a.) — sind nicht einfach, aber lösbar.
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "C-bge-technisch-umsetzbar"
+}
+
+// Schluss (3) von <Umsetzbarkeit> (umsetzbarkeit.argdown, Wortlaut identisch)
+[Praktische Unloesbarkeit spricht nicht gegen das BGE]: Praktische Unloesbarkeit spricht nicht gegen das BGE.
+
+// Schluss von <Beduerftigkeitspruefung bleibt> (Butterwegge Z.15/17)
+[Allgemein-bedingungsloses BGE nicht verwirklichbar]: Die Beduerftigkeitspruefung bleibt: Ein real verwirklichtes BGE waere weder allgemein noch bedingungslos — das allgemeine, bedingungslose Grundeinkommen der Befuerworter ist so nicht zu verwirklichen.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-bge-nicht-verwirklichbar"
+}
+
+// Schluss von <Arbeit als Status- und Sinnquelle> (Butterwegge Z.21)
+[Soziale Ausgrenzung bleibt]: Selbst wenn Erwerbslose durch ein Grundeinkommen materiell besser abgesichert waeren, bliebe das Problem ihrer sozialen Ausgrenzung bestehen.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "C-soziale-ausgrenzung-bleibt"
+}
+
+// Schluss von <Migrations-Einwand> (migrations-einwand.argdown (4); Wortlaut identisch)
+[Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch]: Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch.
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "C-bge-als-buerrecht-problematisch"
+}
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+/* Opielka (PRO BGE) */
+
+<Alternativen-Argument>: Weil die einzige realistische Alternative zum BGE die Fortschreibung der Workfare-Agenda ist und diese keine akzeptable Zukunft der Sozialpolitik ist, ist eine Strukturinnovation wie das BGE erforderlich. // Interpretation auf Schemaniveau: pragmatisches Alternativen-Argument
+// (RFC 0001, D2 entschieden; M6-geabschwaechte Praemisse (1) instanziiert D2)
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "A-alternativen-argument"
+}
+
+<Rechtebasierte Begruendung>: Weil ein Grundeinkommen jedem Mitglied der Gesellschaft unabhaengig von Leistung und Herkunft ein Recht auf ein existenzsicherndes Einkommen gewaehrt, ist es ein soziales Buergerrecht (Grundrecht).
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "A-rechtebasierte-begruendung"
+}
+
+<Migrations-Einwand>: Weil ein Grundeinkommen vermutlich dazu beitragen wuerde, dass wohlhabende Gesellschaften noch genauer pruefen, welche Zuwanderer die besten Integrationschancen haben, ist ein allgemeines Grundeinkommen als soziales Buergerrecht problematisch. // M4: Hintergrund-Einwand (Opielka Z.21, Einwandbehandlung)
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "A-migrations-einwand"
+}
+
+<Grundrechte sichern>: Weil ein Grundeinkommen jedem Mitglied ein Recht auf ein existenzsicherndes Einkommen gewaehrt und Grundrechte auf Einkommen zu sichern sind, sollte die Gesellschaft allen Mitgliedern unmittelbare Teilhabe am gesellschaftlichen Reichtum sichern. // RFC 0002 Kante 1: konstruiertes Bruecken-Argument (praktischer Syllogismus, Anker corpus/position_opielka.md:21) statt der ungroundbaren Entailment-Kante; konstruiertes Argument, kein annotation_ids-Block (no span)
+
+<Selektionsproblematik ist unspezifisch>: Weil die Selektionsproblematik fuer jede gute Sozialpolitik (Gesundheit, Bildung, Wohnen, Pflege) gilt und das BGE nicht spezifisch trifft, entkraeftet dieser Einwand das BGE nicht. // synopsis, offene Frage 3 — durch D3 entschieden: Widerlegung (keine Konzession)
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "A-selektionsproblematik"
+}
+
+<Umsetzbarkeit>: Weil die technische Umsetzung des BGE (Kombilohn, Verhaeltnis zu Rente) nicht einfach, aber loesbar ist, spricht praktische Unloesbarkeit nicht gegen das BGE.
+{
+  annotation_ids:
+    work/annotations/position_opielka.yml:
+      - "A-umsetzbarkeit"
+}
+
+/* Butterwegge (CONTRA BGE) */
+
+<Konstruktionsbruch>: Weil der Wohlfahrtsstaat seit dem 19. Jahrhundert auf Sozialversicherungen basiert und das BGE mit dieser Konstruktionslogik bricht, wuerde das BGE die Architektur des Wohlfahrtsstaats zerstoeren.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-konstruktionsbruch"
+}
+
+<Sicherung basiert auf Erwerbsarbeit>: Weil soziale Sicherung auf Erwerbsarbeit basiert und sich von ihr nicht entkoppeln laesst, wuerde das BGE, das diese Kopplung aufloest, die Architektur des Wohlfahrtsstaats zerstoeren. // M4: D4-Split (oekonomisches Entkopplungs-Argument, Butterwegge Z.21, parallel zu <Konstruktionsbruch>)
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-sicherung-basiert-erwerbsarbeit"
+}
+
+<Gießkannengerechtigkeits-Einwand>: Weil eine gleiche Zahlung auf ungleiche Einkommens- und Vermoegensverhaeltnisse ungerecht ist (Gleiches gleich, Ungleiches ungleich), waere das BGE ungerecht.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-giesskannengerechtigkeit"
+}
+
+<Finanzierungsdilemma>: Weil das BGE nur in voller Allgemeinheit oder mit Beduerftigkeitsabstufung verwirklichbar ist, in voller Allgemeinheit aber Finanzmassen weit ueber dem Bundeshaushalt erforderte (also nicht finanzierbar waere) und in der Abstufungsvariante weder allgemein noch bedingungslos waere (also das Versprechen eines gerechten Grundeinkommens verfehlte), ist das BGE in keiner Variante zugleich finanzierbar und gerecht.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-finanzierungsdilemma"
+}
+
+<Beduerftigkeitspruefung bleibt>: Weil das BGE bei Einkommensanrechnung das Finanzamt an die Stelle des Jobcenters setzte, waere es dann weder allgemein noch bedingungslos.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-beduerftigkeitspruefung-bleibt"
+}
+
+<Arbeit als Status- und Sinnquelle>: Weil in einer Arbeitsgesellschaft Lebenszufriedenheit, Status und Selbstwertgefuehl an der Berufstaetigkeit haengen, blieben auch materiell abgesicherte Erwerbslose sozial ausgegrenzt.
+{
+  annotation_ids:
+    work/annotations/position_butterwegge.yml:
+      - "A-arbeit-status-sinn"
+}
+
+<Butterwegges Gesamturteil>: Weil das BGE die Architektur des Wohlfahrtsstaats zerstoeren wuerde, ungerecht waere und in keiner Variante zugleich finanzierbar und gerecht ist, zerstoert es die Architektur des Wohlfahrtsstaats, ist ungerecht, nicht finanzierbar und entkoppelt zu Unrecht soziale Sicherung von Erwerbsarbeit. // RFC 0002 Kante 3: Bruecken-Argument zur Aggregation (Konjunktions-Einfuehrung, gesamturteil-butterwegge.argdown); [Soziale Ausgrenzung bleibt] gehoert nicht zur Aggregation (D4-Fund); konstruiertes Argument, kein annotation_ids-Block (no span)
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+// O:21-Fazit: Konsolidierungskandidat (RFC 0003) vom Projektmanager verworfen
+// (evaluativer Coda, dargestellt durch [Opielka-These]); kein eigener Knoten.
+[Opielka-These]
+  <+ <Alternativen-Argument>
+  <+ <Grundrechte sichern>
+
+[BGE als soziales Buergerrecht]
+  <+ <Rechtebasierte Begruendung>
+  +> <Grundrechte sichern>
+
+<Rechtebasierte Begruendung>
+
+<Grundrechte sichern>
+
+<Alternativen-Argument>
+
+<Migrations-Einwand>
+  +> [Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch]  // gleiche Aussage (Wortlaut der Konklusion in migrations-einwand.argdown (5))
+
+<Selektionsproblematik ist unspezifisch>
+  -> <Migrations-Einwand>  // Angriff auf die implizite Praemisse (3) [Die Selektionsproblematik ist ein spezifischer Einwand gegen das BGE]; deklariert in migrations-einwand.argdown
+
+[Die technischen Umsetzungsfragen des BGE sind loesbar]
+  +> <Umsetzbarkeit>  // Praemisse (1) von <Umsetzbarkeit> (umsetzbarkeit.argdown)
+
+[Praktische Unloesbarkeit spricht nicht gegen das BGE]
+  <+ <Umsetzbarkeit>
+
+<Umsetzbarkeit>
+
+[Allgemein-bedingungsloses BGE nicht verwirklichbar]
+  <+ <Beduerftigkeitspruefung bleibt>
+
+<Beduerftigkeitspruefung bleibt>
+
+[BGE nicht zugleich finanzierbar und gerecht]
+  <+ <Finanzierungsdilemma>
+
+<Finanzierungsdilemma>
+  <+ <Beduerftigkeitspruefung bleibt>  // seriell (zweites Horn des Dilemmas, Z.15/17): Schluss (6) von <Beduerftigkeitspruefung bleibt> = Praemisse (5) hier, gleichlautend (Detailkette dorthin ausgegliedert, finanzierungsdilemma.argdown Kommentar)
+
+[BGE waere ungerecht]
+  <+ <Gießkannengerechtigkeits-Einwand>
+
+// Bewusst keine direkte Kante [BGE waere ungerecht] <-> [BGE als soziales
+// Buergerrecht] (B2<->O1): vom Rekonstrukteur als kein Widerspruch bewertet;
+// dokumentierte bewusste Absenz (RFC 0003).
+
+<Gießkannengerechtigkeits-Einwand>
+
+[Butterwegge-These]
+  <+ <Butterwegges Gesamturteil>
+
+<Butterwegges Gesamturteil>
+  <+ [BGE zerstoert die Wohlfahrtsstaatsarchitektur]
+  <+ [BGE waere ungerecht]
+  <+ [BGE nicht zugleich finanzierbar und gerecht]
+
+[BGE zerstoert die Wohlfahrtsstaatsarchitektur]
+  <+ <Konstruktionsbruch>
+  <+ <Sicherung basiert auf Erwerbsarbeit>
+
+[Soziale Ausgrenzung bleibt]
+  <+ <Arbeit als Status- und Sinnquelle>  // M4: dialektisches Ziel (implizite Praemisse der Teilhabe-Zusage) — in der Rekonstruktion geklaert
+
+<Arbeit als Status- und Sinnquelle>
+
+<Sicherung basiert auf Erwerbsarbeit>

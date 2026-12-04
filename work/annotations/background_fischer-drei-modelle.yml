@@ -1,0 +1,28 @@
+---
+source: corpus/background_fischer-drei-modelle.md
+---
+- kind: section
+  id: S-fischer-einleitung-rechtfertigungen
+  title: "Einleitung: Was das BGE ist und drei Rechtfertigungslinien"
+  summary: "Titel, Quellennotiz, Lead und Begriffsbestimmung: Das Grundeinkommen erhält jede und jeder ohne Bedingungen, ohne Bedarf und ohne Gegenleistung, in existenzsichernder Höhe. Es ist das Gegenteil des Leistungsprinzips des aktuellen Sozialsystems; der Kurswechsel lässt sich mit drei Überzeugungen begründen — das BGE sei gerecht (Wohlstand geht auf die Leistungen aller zurück), sinnvoll (stärkt Freiheit und Anerkennung nicht-marktlicher Tätigkeiten) und machbar (bei vorhandener Produktivität finanzierbar)."
+  regex: '^# Das Bedingungslose Grundeinkommen - Drei Modelle'
+- kind: section
+  id: S-fischer-verschiedene-modelle
+  title: "Verschiedene Modelle eines Grundeinkommens"
+  summary: "Abgrenzung: Einige Grundsicherungsansätze klingen nach einem BGE, entsprechen ihm aber nicht — etwa das Liberale Bürgergeld der FDP, das an Bedürftigkeit gebunden ist. Einige Initiativen fördern nur die Idee, andere legen konkrete Ausgestaltungsvorschläge vor; drei Modelle werden skizziert, die sich in Annahmen und systematischen Begründungen am meisten unterscheiden."
+  regex: '^## Verschiedene Modelle eines Grundeinkommens'
+- kind: section
+  id: S-fischer-solidarisches-buergergeld
+  title: "Straubhaar/Althaus: Solidarisches Bürgergeld"
+  summary: "Das Solidarische Bürgergeld als starke Vereinfachung des Steuer- und Sozialleistungssystems: 600 Euro für Erwachsene, 300 Euro für Kinder bedingungslos, finanziert über eine negative Einkommensteuer mit 50/25 Prozent Steuersätzen an der Transfergrenze. Im Gegenzug Abschaffung sämtlicher Sozialversicherungen und Sozialleistungen sowie vollständige Deregulierung des Arbeitsmarktes — ein wirtschaftsfreundlicher Ansatz, der auf die freien Kräfte des Marktes setzt und staatliche Eingriffe und Bürokratie reduzieren will."
+  regex: '^## Straubhaar/Althaus: Solidarisches Bürgergeld'
+- kind: section
+  id: S-fischer-emanzipatorisches-bge
+  title: Emanzipatorisches Grundeinkommen
+  summary: "Das Emanzipatorische Grundeinkommen (BAG Grundeinkommen der Linken) steht dem Solidarischen Bürgergeld in Grundannahmen und Gerechtigkeitsvorstellungen konträr gegenüber: Höhe gebunden an das Volkseinkommen (zur Hälfte als Grundeinkommen ausgezahlt, 2013: 1080/540 Euro), finanziert über Grundeinkommensabgabe und Steuererhöhungen bei hohen Einkommen und Vermögen. Die Sozialversicherungen werden nicht ersatzlos gestrichen, sondern als solidarische BürgerInnenversicherung umgestaltet; dazu präventive Sozialpolitik, Arbeitszeitverkürzung und höherer Mindestlohn — sozialer Ausgleich und emanzipatorische Effekte im Zentrum."
+  regex: '^## Emanzipatorisches Grundeinkommen'
+- kind: section
+  id: S-fischer-werner-konsumsteuer
+  title: "Werner: Grundeinkommen und Konsumsteuer"
+  summary: "Das Modell von Hardorp und Werner begründet das Grundeinkommen über eine Umgestaltung des Steuersystems: Nicht Einkommen, sondern Konsum wird besteuert; das Grundeinkommen schafft den sozialen Ausgleich dafür, dass der Freibetrag des Existenzminimums entfällt, und soll Teilhabe und freie Entscheidungen über Leben und Arbeit ermöglichen. Werner nennt kein genaues Modell (1000 Euro als Beispiel), hält Vollbeschäftigung für unrealistisch und sieht alle Formen der Arbeit als sinnstiftend."
+  regex: '^## Werner: Grundeinkommen und Konsumsteuer'

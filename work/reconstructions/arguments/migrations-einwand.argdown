@@ -1,0 +1,26 @@
+/*
+  Logische Rekonstruktion: <Migrations-Einwand> (Opielka, Z.21).
+  Owned by: reconstructor. Included from main.argdown; Gist in map.argdown.
+  Einwandbehandlung: Opielka rueckt hier den Einwand eines Kritikers ein und
+  verwirft ihn in <Selektionsproblematik ist unspezifisch>. Grobe
+  Rekonstruktion (Nebenargument), ohne Formalisierung.
+  RFC R1-minor: (a) Die deklarierte Relation (4) -> [BGE als soziales
+  Buergerrecht] wurde entfernt: "problematisch" und "ist ein Grundrecht"
+  (O:17) koennen beide wahr sein; ein Problematischkeits-Urteil schwaecht den
+  Bestehens-Claim nicht. (b) Re-Ankerung: Die textgegebene Kritik (O:21:
+  "Vorurteil bestaetigt", "opulente Sozialsysteme einwandern wollen") steht nun
+  als Praemissen (1)-(2) im Baum; der frueher rein konstruierte implicit
+  premise (2) bleibt als (3) Praemisse erhalten, damit der verminderte Angriff
+  <Selektionsproblematik ist unspezifisch> -> <Migrations-Einwand> weiter auf
+  eine Praemisse des Arguments zielt und gruendbar bleibt (Karte: Kante
+  unveraendert).
+*/
+
+<Migrations-Einwand> {implicit_premises: [3,4]}
+
+(1) Ein Grundeinkommen wuerde vermutlich dazu beitragen, dass wohlhabende Gesellschaften noch genauer pruefen, welche Zuwanderer die besten Integrationschancen haben.  // corpus/position_opielka.md:21
+(2) Nach der Sorge der Kritiker wuerde durch ein allgemeines Grundeinkommen fuer Fluechtlinge das Vorurteil bestaetigt, dass Auslaender in opulente Sozialsysteme einwandern wollen.  // corpus/position_opielka.md:21 (Opielka rueckt die Sorge als rhetorische Frage ein; hier explizit als Zuschreibung an die Kritiker formuliert)
+(3) [Die Selektionsproblematik ist ein spezifischer Einwand gegen das BGE]: Die Selektionsproblematik ist ein spezifischer Einwand gegen das BGE.  // implizit; Ziel des verminderten Angriffs von <Selektionsproblematik ist unspezifisch> (Wortlaut angeglichen an (3) dort)
+(4) Ein Vorhaben, gegen das ein spezifischer Einwand besteht, ist problematisch.  // implizit
+-- {"from": [1,2,3,4], "scheme": "Einwand-Argument (Angriff durch spezifischen Einwand)"} --
+(5) [Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch]: Ein allgemeines Grundeinkommen ist als soziales Buergerrecht problematisch.

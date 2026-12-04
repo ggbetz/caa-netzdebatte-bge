@@ -1,5 +1,5 @@
 ===
-title: TBA
+title: "Argumentationsanalyse: Zukunft der Arbeit - Bedingungsloses Grundeinkommen (Opielka pro, Butterwegge contra)"
 description: Single central entrypoint for this CAA (frontmatter and @include lines only)
 owner: reconstructor
 ===
@@ -11,3 +11,16 @@ owner: reconstructor
 */
 
 @include(map.argdown)
+@include(arguments/rechtebasierte-begruendung.argdown)
+@include(arguments/konstruktionsbruch.argdown)
+@include(arguments/alternativen-argument.argdown)
+@include(arguments/selektionsproblematik.argdown)
+@include(arguments/beduerftigkeitspruefung-bleibt.argdown)
+@include(arguments/umsetzbarkeit.argdown)
+@include(arguments/giesskannengerechtigkeits-einwand.argdown)
+@include(arguments/finanzierungsdilemma.argdown)
+@include(arguments/arbeit-als-status-und-sinnquelle.argdown)
+@include(arguments/sicherung-basiert-auf-erwerbsarbeit.argdown)
+@include(arguments/migrations-einwand.argdown)
+@include(arguments/grundrechte-sichern.argdown)
+@include(arguments/gesamturteil-butterwegge.argdown)
