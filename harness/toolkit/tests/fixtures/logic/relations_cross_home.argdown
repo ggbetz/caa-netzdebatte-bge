@@ -1,0 +1,22 @@
+===
+title: Relations cross-file home
+description: RFC 0019 fixture; declares the symbols the inline target in relations_cross_attack uses
+===
+
+<Arm>
+
+(1) [Forced]: We are forced to choose geoengineering over catastrophe.
+  {
+    formula: "(forced geo cat)"
+    declarations:
+      "(declare-sort Option)": "policy options"
+      "(declare-const geo Option)": "geoengineering"
+      "(declare-const cat Option)": "catastrophe"
+      "(declare-fun forced (Option Option) Bool)": "forced to choose the first over the second"
+      "(declare-fun shouldChoose (Option) Bool)": "should be chosen"
+  }
+(2) [Choose]: If we are forced to choose geoengineering, we should choose it.
+  {formula: "(=> (forced geo cat) (shouldChoose geo))"}
+-- {"from": [1, 2], "scheme": "modus ponens"} --
+(3) [Should]: We are forced to choose geoengineering, and should choose it.
+  {formula: "(and (forced geo cat) (shouldChoose geo))"}

@@ -1,0 +1,62 @@
+# Records in TEMPLATE_COMMIT the commit of main whose content a repository
+# created with "Use this template" starts from: GitHub copies main's files but
+# no history, so a copy cannot otherwise tell which commit it came from
+# (docs/contributing.md, Releases). Runs in the template only; in copies it is
+# skipped, and their TEMPLATE_COMMIT stays as copied.
+#
+# The recorded SHA is the last commit on main that changes anything besides
+# TEMPLATE_COMMIT, so the bot's own commits never count and a commit that
+# lands while the bot's PR is open is picked up by the next run.
+#
+# main requires pull requests (ruleset "main"), so the bot opens a PR from
+# bot/template-commit, squash-merges it at once and deletes the branch. Its
+# merge into main starts no workflows (GITHUB_TOKEN), so this does not
+# trigger itself; ci ignores PRs that change only TEMPLATE_COMMIT.
+name: template-commit
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: template-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  record:
+    if: github.repository == 'debatelab/argunauts-starter'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: bot/template-commit
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 50
+
+      - name: Open and merge a PR updating TEMPLATE_COMMIT
+        run: |
+          sha=$(git log -1 --format=%H -- . ':(exclude)TEMPLATE_COMMIT')
+          if [ -f TEMPLATE_COMMIT ] && [ "$(cat TEMPLATE_COMMIT)" = "$sha" ]; then
+            echo "TEMPLATE_COMMIT is current ($sha)"; exit 0
+          fi
+          echo "$sha" > TEMPLATE_COMMIT
+          short=$(echo "$sha" | cut -c1-7)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add TEMPLATE_COMMIT
+          git commit -m "chore: record template commit $short"
+          git push --force origin "$BRANCH"
+          gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -qx OPEN \
+            || gh pr create --base main --head "$BRANCH" --title "chore: record template commit $short" \
+                 --body "Automated by .github/workflows/template-commit.yml: TEMPLATE_COMMIT ← $sha."
+          gh pr edit "$BRANCH" --title "chore: record template commit $short"
+          gh pr merge "$BRANCH" --squash --subject "chore: record template commit $short" --body ""
+          git push origin --delete "$BRANCH" || true

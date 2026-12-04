@@ -1,0 +1,20 @@
+===
+title: Relations cross-file attack
+description: RFC 0019 fixture; the inline target uses cat and forced, declared only in relations_cross_home
+===
+
+<Denial>
+
+(1) [Never]: Geoengineering should never be chosen.
+  {
+    formula: "(not (shouldChoose geo))"
+    declarations:
+      "(declare-sort Option)": "policy options"
+      "(declare-const geo Option)": "geoengineering"
+      "(declare-fun shouldChoose (Option) Bool)": "should be chosen"
+  }
+-- {"from": [1], "scheme": "repetition"} --
+(2) [NotChoose]: Geoengineering should not be chosen.
+  {formula: "(not (shouldChoose geo))"}
+  -> [Should]
+    {formula: "(and (forced geo cat) (shouldChoose geo))"}

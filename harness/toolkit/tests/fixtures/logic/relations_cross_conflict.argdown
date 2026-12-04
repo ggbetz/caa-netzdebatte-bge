@@ -1,0 +1,16 @@
+===
+title: Relations cross-file conflict
+description: RFC 0019 fixture; declares cat differently from relations_cross_home
+===
+
+<Other>
+
+(1) [Cat]: Cat holds.
+  {
+    formula: "cat"
+    declarations:
+      "(declare-const cat Bool)": "cat"
+  }
+-- {"from": [1], "scheme": "repetition"} --
+(2) [Cat2]: Cat holds.
+  {formula: "cat"}

@@ -1,0 +1,17 @@
+# Showcase metadata (RFC 0015 §3). Copy to the repository root as
+# showcase.yaml, fill in, commit; then tag HEAD showcase-<n> and run
+# `just showcase-export`. One entry under `corpus` per file in corpus/.
+title: <Question or topic of the debate>
+summary: >-
+  <One or two sentences: what was analysed, from which source.>
+topics: [<topic>, <topic>]
+language: en
+authors: [{ name: <Name>, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts), as an SPDX identifier. Not the corpus: quoted spans stay under
+# their authors' copyright. Optional; remove the line to state none.
+license: CC-BY-4.0
+corpus:
+  <file>.md:
+    citation: '<Author. "Title". Publisher, date.>'
+    url: <https://…>   # optional
