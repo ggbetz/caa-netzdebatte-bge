@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ses_dbefb5244ffespmIZBr5vvmHvb",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.3.0",
+    "commit": "df6c6cb",
+    "dirty": false
+  },
+  "client": "tui",
+  "label": null,
+  "started": "2026-12-04T12:25:55Z",
+  "ended": "2026-12-04T12:33:31Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_dbefb5244ffespmIZBr5vvmHvb",
+      "parent": null,
+      "role": "onboarding",
+      "title": "German caa project setup",
+      "outcome": "succeeded",
+      "started": "2026-12-04T12:25:55Z",
+      "ended": "2026-12-04T12:33:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 35,
+          "tokens": {
+            "input": 41133,
+            "output": 7989,
+            "reasoning": 2275,
+            "cache_read": 737024,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 39,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dbefb430bffe30YegT5z8KLhpq",
+      "parent": "ses_dbefb5244ffespmIZBr5vvmHvb",
+      "role": "research-assistant",
+      "title": "Survey CAA corpus",
+      "outcome": "succeeded",
+      "started": "2026-12-04T12:25:59Z",
+      "ended": "2026-12-04T12:26:06Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 3,
+          "tokens": {
+            "input": 13056,
+            "output": 1573,
+            "reasoning": 50,
+            "cache_read": 17792,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

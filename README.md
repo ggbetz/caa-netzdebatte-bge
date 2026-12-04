@@ -2,14 +2,72 @@
 
 <img src="docs/assets/logo.png" alt="Argunauts logo" width="120"/>
 
-# Argunauts: [YOUR_PROJECT_TITLE]
+# Argunauts: Die Debatte um das bedingungslose Grundeinkommen — Systematic CAA
 
-[![ci](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml)
+[![ci](https://github.com/ggbetz/caa-netzdebatte-bge/actions/workflows/ci.yml/badge.svg)](https://github.com/ggbetz/caa-netzdebatte-bge/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/debatelab/argunauts-starter)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/ggbetz/caa-netzdebatte-bge)
 [![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
+<!-- TODO after showcase release: [![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/ggbetz-caa-netzdebatte-bge-showcase-1/) -->
 
 </div>
+
+## About this repository
+
+A systematic comprehensive argumentation analysis of the **debate on the unconditional basic income** (*bedingungsloses Grundeinkommen*, BGE), drawn from the bpb dossier [*Netzdebatte "Zukunft der Arbeit"*](https://www.bpb.de/themen/medien-journalismus/netzdebatte/217516/zukunft-der-arbeit/) (2015–2016). The analysis focuses on the two position papers, one for and one against the BGE; the dossier's background texts serve only to make the positions' references explicit and to clarify their content. Corpus and all analysis artifacts are in German. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+
+**Sources.** Eleven texts in [`corpus/`](corpus/), taken verbatim from bpb.de, each with author, date, source URL and licence:
+
+*Positions* (the object of the analysis):
+
+- [`position_opielka.md`](corpus/position_opielka.md): Michael Opielka, "Was für ein Grundeinkommen spricht" (pro, 21.12.2015).
+- [`position_butterwegge.md`](corpus/position_butterwegge.md): Christoph Butterwegge, "Das bedingungslose Grundeinkommen zerstört den Wohlfahrtsstaat" (contra, 21.12.2015).
+
+*Background* (the dossier's "Hintergrund" section):
+
+- [`background_editorial.md`](corpus/background_editorial.md): Netzdebatte Redaktion, "Editorial: Zukunft der Arbeit" (21.12.2015).
+- [`background_fischer-drei-modelle.md`](corpus/background_fischer-drei-modelle.md): Ute Fischer, "Das Bedingungslose Grundeinkommen – Drei Modelle" (17.03.2016).
+- [`background_morozov-silicon-valley.md`](corpus/background_morozov-silicon-valley.md): Evgeny Morozov, "Das Silicon Valley fordert ein Grundeinkommen – gut so!" (07.04.2016; first published in *Süddeutsche Zeitung*, 08.03.2016).
+- [`background_presseschau.md`](corpus/background_presseschau.md): Netzdebatte Redaktion, "Presseschau: Das Bedingungslose Grundeinkommen" (04.02.2016).
+- [`background_arbeit-per-click.md`](corpus/background_arbeit-per-click.md): Netzdebatte Redaktion, "Arbeit per Click: das Potenzial der Crowd nutzen" (interview with Jan Marco Leimeister, 19.01.2016).
+- [`background_muench-umbrueche.md`](corpus/background_muench-umbrueche.md): Merlin Münch, "Umbrüche: Arbeit war gestern, oder?" (02.02.2016).
+- [`background_nie-wieder-normal.md`](corpus/background_nie-wieder-normal.md): "Nie wieder 'normal' arbeiten!" (20.01.2016).
+- [`background_post-arbeitsgesellschaft.md`](corpus/background_post-arbeitsgesellschaft.md): "Leben in der Post-Arbeitsgesellschaft" (25.01.2016).
+- [`background_glossar.md`](corpus/background_glossar.md): "Glossar: Zukunft der Arbeit" (21.12.2015).
+
+**What's in the debate.** Opielka argues for a guaranteed basic income as a social civil right: in a globalized welfare capitalism, social policy needs a human-rights foundation rather than ever tighter coupling of benefits to paid work; a basic income society is a rich society that makes its wealth accessible to all, and the right to an income belongs among the social rights the courts and most citizens already accept. Butterwegge argues that the BGE would destroy the welfare state: it breaks with the contribution-based social insurance architecture, follows the "watering-can principle" by paying equal sums to unequal people, faces a financing dilemma (either unaffordable and unjust towards the needy, or means-tested and so neither universal nor unconditional), and cannot overcome the social exclusion that comes with unemployment in a work-centred society. The background texts supply the dossier's context: three BGE models (Straubhaar/Althaus, the Linke's emancipatory model, Werner), Silicon Valley's interest in the BGE, crowd work, automation and demographic change.
+
+**Setup.** The *systematic* profile in [`work/spec.md`](work/spec.md), tailored in onboarding; decisions and the principal's answers are recorded in the [project charter](work/rfcs/0000-project-charter.md). Changes from the profile defaults:
+
+```diff
++The primary corpus is in German, and all analysis artifacts of this project (synopsis, annotations, argument map, logical reconstructions, RFCs) shall be written in German.
++
++The corpus contains two position documents (Opielka: pro basic income; Butterwegge: contra basic income) and nine background documents. The argumentative analysis (annotations, argument map, logical reconstructions) strictly focuses on the arguments of the position documents; background documents are used only to make references in the positions' argumentation explicit or to clarify its content.
+```
+
+Scope follows this focus instead of covering the whole corpus:
+
+- *Annotations*: the position documents get argument and claim spans; background documents get sections only, except for precisely those passages whose claims or arguments are used in the map.
+- *The map* covers the arguments and claims of the position documents; background material enters only where it makes the positions' references explicit or clarifies their content.
+- *Reconstructions* are restricted to arguments of the two position documents; background arguments are not reconstructed.
+
+Goals, rationality standard (deductive validity in classical logic), documentation, scale, exactness and accuracy (plausibility first) are the profile defaults. Formalization coverage is `selected`; breaking spec changes need no approval during the run; the run starts with a pilot slice of the two position documents.
+
+**Results.** *[TBD after the run: validation status (`just all-validate`: errors/warnings), milestones in [`work/plan.md`](work/plan.md), review-lead verdict on the spec.]* *[TBD: the key questions and the main pro and contra arguments identified, with links to RFCs.]* The [argument map](work/reconstructions/main.argdown) has *[N]* arguments and *[N]* claims with *[N]* support and *[N]* attack relations. *[TBD: how the two positions engage each other; which objections target which premises.]* *[N]* arguments are [reconstructed](work/reconstructions/arguments/), *[N]* formalized and checked with Z3. After onboarding, the run took *[N]* sessions (*[N]* agent sessions, about *[N]* minutes) with *[MODEL]*; logs are in [`runs/`](runs/).
+
+Known weaknesses, measured against the spec:
+
+- *[TBD after review.]*
+
+<!-- TODO after the run: render the map to docs/assets/argument-map.{png,svg} and uncomment.
+[![Argument map of the debate on the unconditional basic income](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
+
+*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Isolated nodes are not shown. Click for the zoomable SVG.*
+-->
+
+**Licence note.** The corpus texts are taken from bpb.de and are not covered by this repository's AGPL-3.0 licence. Eight of them are published by the bpb under [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/); the editorial, the glossary and Morozov's article carry no licence notice on their pages and remain under their original copyright. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original terms.
+
+---
 
 A team of AI agents that analyses the argumentation in your texts. You put source texts in `corpus/`; the agents produce, in `work/`:
 
@@ -147,7 +205,7 @@ By default the governance-steward records breaking spec changes as RFCs in `work
 
 | Path | Contents |
 |---|---|
-| `corpus/` | Your source texts. The sample texts shipped here (`varnholt-*.md`, an exchange of op-eds on a congestion charge) are fictional, written as a test case for this template, released under CC0, and cite real studies. |
+| `corpus/` | Your source texts |
 | `work/` | The analysis: spec, plan, annotations, reconstructions |
 | `models.yaml` | LLM providers and models ([environment.md](docs/environment.md#models)) |
 | `method/` | Guidelines, schemas, templates and a worked example ([index](method/index.md)) |

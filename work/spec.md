@@ -1,6 +1,6 @@
 ---
 title: Reconstruction Requirements Specification (RRS)
-subtitle: "Project: <PROJECT_TITLE>"
+subtitle: "Project: BGE-Debatte (bpb Netzdebatte 'Zukunft der Arbeit')"
 owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
@@ -8,15 +8,7 @@ approve_breaking_changes: false  # true: breaking changes wait for principal app
 screening: {enabled: true}  # screens run in review via just all-screen (RFC 0012)
 ---
 
-<!--
-This boilerplate is a complete, valid specification (the "systematic"
-profile) — the project runs with it as shipped. To tailor it, run the
-optional onboarding agent before content work starts: it interviews the
-principal (onboard-project skill) and compiles their choices into this
-file and the project charter (work/rfcs/0000-project-charter.md). Once
-content work exists, spec
-changes go through the governance-steward's RFC route instead.
--->
+<!-- Tailored by onboarding; decisions and follow-ups in work/rfcs/0000-project-charter.md. Spec changes go through the governance-steward's RFC route. -->
 
 <!-- FRAMEWORK ZONE (onboarding-immutable): from here to the PROJECT
 SPECIFICATION heading, this file defines the formal framework — artifact
@@ -104,6 +96,10 @@ This project aims to create a systematically plausible and fruitful CAA of the p
 2. a single, connected argument map, and
 3. logical reconstructions of the individual arguments.
 
+The primary corpus is in German, and all analysis artifacts of this project (synopsis, annotations, argument map, logical reconstructions, RFCs) shall be written in German.
+
+The corpus contains two position documents (Opielka: pro basic income; Butterwegge: contra basic income) and nine background documents. The argumentative analysis (annotations, argument map, logical reconstructions) strictly focuses on the arguments of the position documents; background documents are used only to make references in the positions' argumentation explicit or to clarify its content.
+
 The overarching goals of this project are to understand:
 - What are the most important key questions discussed in the primary corpus?
 - What are the most plausible and interesting argumentative contributions to these issues?
@@ -152,15 +148,16 @@ update them accordingly.
 ## Scope Requirements
 
 *Scope of Annotations*
-- All primary texts shall be covered.
-- Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
+- Position documents are annotated with argument and claim spans; background documents are covered by sections only.
+- Exception: precisely those passages of background documents whose claims or arguments are mapped (to make references in the positions' argumentation explicit or to clarify its content) receive argument or claim spans as well.
 
 *Scope of Argument Map*
-- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
+- The map covers the arguments and claims of the position documents; arguments or claims from background documents are mapped only where they make references in the positions' argumentation explicit or clarify its content.
 - Argumentative material related to auxiliary topics may be omitted. 
 
 *Scope of Logical Reconstructions*
-- Main arguments in argument map are logically reconstructed.
+- Logical reconstructions strictly focus on the arguments of the position documents (`position_opielka.md`, `position_butterwegge.md`).
+- Arguments of background documents are not reconstructed. They may be used in reconstructions and in the map to make references in the positions' argumentation explicit or to clarify its content.
 - Auxiliary arguments in map that are judged to be of minor relevance do not have to be reconstructed in standard form.
 
 
